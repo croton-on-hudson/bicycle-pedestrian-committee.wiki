@@ -6,3 +6,6 @@
 - [Tarrytown has reduced speed limits](https://ecode360.com/10675827#10675827) near schools
 - [Dobbs Ferry speed limits](https://ecode360.com/10566257) seem to be 25 across the board, indicating that the New York State rules do not preclude this
 
+## Committee issues
+View [issues the committee is involved with related to speed limit law](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=is%3Aopen+label%3Aspeeding) in the village
+
