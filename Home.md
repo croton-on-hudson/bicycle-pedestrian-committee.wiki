@@ -10,5 +10,4 @@ We also maintain a project board to track the status of the issues and ideas we 
 - View [the project board](https://github.com/bloombar/bicycle-pedestrian-committee/projects/1) to see
 
 ## The Bicycle & Pedestrian committee
-To find out more about the committee, please see [the README.md document](https://github.com/bloombar/bicycle-pedestrian-committee).
-
+Find out [more about the committee](https://github.com/bloombar/bicycle-pedestrian-committee)
