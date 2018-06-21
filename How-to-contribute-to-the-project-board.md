@@ -38,3 +38,7 @@ To add a new issue to the project board
 - You should now see the new issue card - drag and drop it to the appropriate column on the board
 - Your issue is now added to the project board
 
+![Viewing new issues in project board](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/5.view_new_issues_in_project_board.png?raw=true)
+
+![Dragging new issues to project board](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/6.drag_card_to_project_board_column.png?raw=true)
+
