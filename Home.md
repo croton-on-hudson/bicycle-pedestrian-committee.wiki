@@ -8,6 +8,7 @@ This is a space for collaborative documentation of ideas, problems, and referenc
 ## Project board
 We also maintain a project board to track the status of the issues and ideas we discuss, and how they are progressing from idea to completion.
 - View [the project board](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=is%3Aopen)
+- Learn [[How to contribute to the project board|how to contribute to the project board]]
 
 ## The Bicycle & Pedestrian committee
 Find out [more about the committee](https://github.com/croton-on-hudson/bicycle-pedestrian-committee)
