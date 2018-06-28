@@ -10,6 +10,7 @@
 - **Yorktown** has [reduced speed limits](https://www.ecode360.com/6853200?highlight=limit,limitations,limited,limits,speed,speed%20limit,speeding,speeding%20limitations) to 15 mph near schools, 25 mph near parks, and 25 mph on many other roads.
 - **Briarcliff Manor** has reduced speed limits to [10 mph and 15 mph near schools](https://www.ecode360.com/32437477?highlight=speed,speed%20limit,speed%20limits), [25 mph on Pleasantville Rd](https://www.ecode360.com/32437474?highlight=speed,speed%20limit,speed%20limits).
 - **Bedford** has a reduced speed limit of [10 mph within recreational areas](https://www.ecode360.com/6235851?highlight=limited,speed,speed%20limit,speed%20limitations#6235851), [lower speeds near scenic and historic areas](https://www.ecode360.com/6235514?highlight=speed%20limit,speed%20limits#6235514), [15 mph in parking lots](https://www.ecode360.com/6236781?highlight=limitation,speed#6236781), and they have coded that [pedestrians generally have priority](https://www.ecode360.com/6236782?highlight=limitation,speed).
+- **Pleasantville** has a reduced speed limit of [15 mph near schools](https://ecode360.com/10903036#10903036).
 - **Ossining** has reduced speed limits to [15 mph near the elementary school](https://www.ecode360.com/8410514?highlight=speed,speed%20limit,speed%20limits)
 - **Greenburgh** has reduced speed limits to [20 mph near schools](https://www.ecode360.com/6819621#6819621) and [25 mph on most busy roads](https://www.ecode360.com/6819620?highlight=speed%20limit,speed%20limits)
 
