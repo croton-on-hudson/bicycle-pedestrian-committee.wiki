@@ -5,7 +5,9 @@
 - NYC [lowered its speed limit to 25](https://www.roadandtrack.com/car-culture/a14500765/new-york-city-vision-zero/) in 2014.
 - Dobbs Ferry speed limits are [25mph across the board]((https://ecode360.com/10566257)), indicating that the New York State rules do not preclude this.
 - [Tarrytown has reduced speed limits](https://ecode360.com/10675826) to 25 mph on a large number of streets, and to 20 mph near schools.
+- Yorktown has [reduced speed limits](https://www.ecode360.com/6853200?highlight=limit,limitations,limited,limits,speed,speed%20limit,speeding,speeding%20limitations) to 15mph near schools, 25mph near parks, and 25 mph on many other roads.
 - Briarcliff Manor has reduced speed limits to [10mph and 15mph near schools](https://www.ecode360.com/32437477?highlight=speed,speed%20limit,speed%20limits), [25mph on Pleasantville Rd](https://www.ecode360.com/32437474?highlight=speed,speed%20limit,speed%20limits).
+- Bedford has a reduced speed limit of [10mph within recreational areas](https://www.ecode360.com/6235851?highlight=limited,speed,speed%20limit,speed%20limitations#6235851), [lower speeds near scenic and historic areas](https://www.ecode360.com/6235514?highlight=speed%20limit,speed%20limits#6235514), [15mph in parking lots](https://www.ecode360.com/6236781?highlight=limitation,speed#6236781), and they have coded that [pedestrians generally have priority](https://www.ecode360.com/6236782?highlight=limitation,speed).
 - Ossining has reduced speed limits to [15mph near the elementary school](https://www.ecode360.com/8410514?highlight=speed,speed%20limit,speed%20limits)
 - Greenburgh has reduced speed limits to [20mph near schools](https://www.ecode360.com/6819621#6819621) and [25mph on most busy roads](https://www.ecode360.com/6819620?highlight=speed%20limit,speed%20limits)
 
