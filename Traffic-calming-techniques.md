@@ -1,0 +1,61 @@
+This document describes design ideas for physical and visual cues on streets that encourage people to drive more slowly or simply divert around a particular area. The design of the roadway results in the desired effect (increased safety) without relying on compliance with traffic control devices such as signals or signs and without enforcement.
+
+Most of the notes below have been taken from Cornell Local Roads Program's document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs).
+
+## Road shoulders
+Paved shoulders provide benefits to bicyclists, pedestrians and motorists. They are an excellent way to provide the space needed to enable all users to “share the road” safely. They also extend pavement life, and allow for snow storage, vehicular breakdowns and school bus stops. The New York State Bike Route System includes many miles of paved shoulders along existing Routes 5, 9, 11 and 17, which have been designated as cross-state bike routes
+
+## Bike lanes
+On low speed, medium to low volume roadways, bicyclists can safely share the roadway travel lanes with motorists. Wide curb (outside) lanes, 12-14 feet (approximately 4 meters), allow motorists and bicyclists to co-exist under these conditions.In urban areas with higher volumes of traffic, bike lanes should be considered. Bike lanes provide a dedicated, marked space on the road that helps bring awareness to drivers that bicyclists are to be expected as part of the traffic mix.
+
+## Shared lane markings (a.k.a. "sharrows")
+Painted signs on the pavement indicating cyclists' position on the road.  The cyclist’s proper lane position is guided from the shared lane marking on a street that is not wide enough to accommodate bike lanes
+
+## Sidewalks
+Sidewalks and walkways are “pedestrian lanes” that provide people with space to travel within the public right-of-way while separated from roadway vehicles. Sidewalks are associated with significant reductions in pedestrian collisions with motor vehicles. As volume increases, sidewalks become necessary to safely accommodate pedestrian traffic.
+
+## Driveways
+Several driveway designs may cause safety and access problems for pedestrians, including excessively wide and/or sloped driveways, driveways with large turning radii, multiple adjacent driveways, poorly defined driveways and driveways in areas where motorist attention is focused on finding a gap in congested traffic. In addition, driveways without a level sidewalk landing may not comply with ADA standards.
+
+Examples of driveway improvements include narrowing or closing driveways, tightening turning radii, converting driveways to right-in only or right-out only movements, and providing median dividers on wide driveways.
+
+## Reducing curb radii
+One of the common pedestrian crash types involves a pedestrian struck by a right-turning vehicle at an intersection. A wide curb radius typically results in high-speed turning movements by motorists. Reconstructing the turning radius to a tighter turn will reduce turning speeds, shorten the crossing distance for pedestrians, and also improve sight distance between pedestrians and motorists.Nearby land users and types of road users should be considered when designing an intersection so that curb radii are sized appropriately. If a curb radius is made too small, large trucks or buses may ride over the curb, placing pedestrians in danger.
+
+## Roundabouts
+A roundabout is a type of road junction at which traffic streams around a central island after first yielding to the already circulating traffic. In the United States, it is technically called a “modern roundabout,” to emphasize the distinction from the older, larger type of traffic circle. Roundabouts can replace some signalized intersections without compromising Level of Service (traffic flow), and often serve to improve it.
+
+Smaller neighborhood roundabouts, called mini-circles, can be used in place of 4-way stop signs at intersections. These work better at truly calming the traffic, rather than the stop-speed-stop-speed-stop action that is common with 4-way stop intersections. Both types of roundabouts also drastically reduce the number of right-angle crashes, which are the most serious type of crash often created by vehicles running through a red light or stop sign. One concern with roundabouts is that visually impaired pedestrians will need special training for crossing.
+
+## Chokers
+Chokers are curb extensions that narrow a street by widening its sidewalks or planting strips, effectively creating a pinch point along the street. Chokers can have a dramatic effect by reducing a two-lane street to one lane at the choker point (or two narrow lanes), requiring motorists to yield to each other or slow down. This kind of design is usually only appropriate for low-volume, low-speed streets. Be careful to accommodate bikes through the area as the chokers may push bikes onto the sidewalk or into traffic.
+
+## Crosswalks
+By definition a crosswalk is the natural extension of opposing sidewalks and does not need to be marked to be considered as such. In New York State, motor vehicles are required to yield to pedestrians in the crosswalk whether or not it is marked on the roadway. However, many motorists are not aware of this.
+
+Marked crosswalks are desirable at some high pedestrian volume locations (often in conjunction with other measures) to guide pedestrians along a preferred walking path. In some cases, they can be raised and installed in conjunction with other enhancements that physically reinforce crosswalks and reduce vehicle speeds. It is also sometimes useful to supplement crosswalk markings with warning signs for motorists. 
+
+## Speed tables
+A speed table is a term used to describe a very long and broad speed hump, or a flat-topped speed hump. Sometimes a pedestrian crossing is provided in the flat portion of the speed table. Speed tables can be used in combination with curb extensions where parking exists.
+
+## Midblock crossings
+Pedestrians are sensitive to out-of-the-way travel, and reasonable accommodation should be made to make crossings both convenient and safe at locations with adequate visibility. With this in mind, it may be necessary to provide a crossing for pedestrians at midblock as opposed to an intersection. 
+
+At specific locations where intersections are spaced relatively far apart or substantial pedestrian generators are located between intersections, a midblock crossing may be the answer. However, midblock crossings are not generally expected so good traffic control is critical.
+
+##Crossing islands
+Crossing islands, also known as center islands, refuge islands, pedestrian islands, or median slow points, are islands placed in the center of the street at intersections or mid-block to help protect crossing pedestrians from motor vehicles. Center crossing islands allow pedestrians to deal with only one direction of traffic at a time. Pedestrians can stop partway across the street and wait for an adequate gap in traffic before crossing the second half of the street. Where mid-block or intersection crosswalks are installed at uncontrolled locations (i.e., where no traffic signals or stop signs exist), crossing islands should be considered as a supplement to the crosswalk, especially in multi-lane roadways. Crosswalk signs at the crossing and signs in advance of the crossing should be installed.
+
+If there is enough width, center crossing islands and curb extensions can be used together to create a highly improved pedestrian crossing. Detectable warnings are needed at cut-throughs to identify the pedestrian refuge area to the visually impaired. This kind of facility has been demonstrated to significantly decrease the percentage of pedestrian crashes.
+
+## Curb extensions
+Curb extensions, also known as bulb-outs or neck-downs, extend the sidewalk or curb line out into the parking lane, reducing the effective street width. They significantly improve pedestrian crossings by reducing the crossing distance, visually and physically narrowing the roadway, improving the ability of pedestrians and motorists to see each other and reducing the time that pedestrians are in the street.
+
+Curb extensions placed at an intersection essentially prevent motorists from parking in or too close to a crosswalk or from blocking a curb ramp or crosswalk. Motor vehicles parked too close to corners present a threat to safety by blocking sightlines, obscuring visibility of pedestrians and other vehicles, and making turns particularly difficult for emergency vehicles and trucks. Motorists are encouraged to travel more slowly at intersections or mid-block locations with curb extensions, as the restricted street width serves as a visual cue. Turning speeds at intersections can be reduced by curb extensions with tight curb radii. These extensions also provide additional space for curb ramps and for level sidewalks where existing space is limited.
+
+## Curb ramps
+Curb ramps provide access between the sidewalk and roadway for people using wheelchairs, strollers, walkers, crutches, handcarts, bicycles, and also for seniors and other pedestrians with mobility impairments who have trouble stepping up and down high curbs. Curb ramps must be installed at all intersections and mid-block locations where pedestrian crossings exist, as mandated by Federal legislation (1973 Rehabilitation Act and the ADA1990).
+
+
+## References
+- Cornell Local Roads Program's document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs) outlines a variety of traffic calming techniques (starting on page 30).
