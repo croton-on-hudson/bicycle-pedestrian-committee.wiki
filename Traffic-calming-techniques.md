@@ -11,6 +11,8 @@ On rural roads where speeds are higher, a shoulder helps pedestrians walk a safe
 On low speed, medium to low volume roadways, bicyclists can safely share the roadway travel lanes with motorists. Wide curb (outside) lanes, 12-14 feet (approximately 4 meters), allow motorists and bicyclists to co-exist under these conditions.In urban areas with higher volumes of traffic, bike lanes should be considered. Bike lanes provide a dedicated, marked space on the road that helps bring awareness to drivers that bicyclists are to be expected as part of the traffic mix.
 
 ## Shared lane markings (a.k.a. "sharrows")
+![sharrows](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/sharrows.png?raw=true)
+
 Painted signs on the pavement indicating cyclists' position on the road.  The cyclist’s proper lane position is guided from the shared lane marking on a street that is not wide enough to accommodate bike lanes
 
 ## Sidewalks
