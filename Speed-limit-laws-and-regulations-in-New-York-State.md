@@ -4,6 +4,7 @@
 - NYC [lowered its speed limit to 25](https://www.roadandtrack.com/car-culture/a14500765/new-york-city-vision-zero/) in 2014.
 
 ## Speed limits in other areas of Westchester County
+- **Ardsley** has a [village-wide speed limit of 25 mph](https://www.ecode360.com/5113203?highlight=speed), and a school zone speed limit of 20 mph
 - **Dobbs Ferry** has a [village-wide speed limit of 25 mph](https://www.ecode360.com/10566257?highlight=limits,speed%20limit,speed%20limits#10566257), and 20 mph near schools, indicating that the New York State rules do not preclude this.
 - **Hastings-on-Hudson** has a [village-wide speed limit of 25 mph](https://ecode360.com/10991030?highlight=speed#10991030) and 20 mph near the school zone on Farragut Avenue.
 - **Irvington** has established a [village-wide speed limit of 25 mph, and a school zone speed limit of 15 mph](https://www.ecode360.com/11800370?highlight=speed,speeding)
