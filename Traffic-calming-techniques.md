@@ -3,7 +3,9 @@ This document describes design ideas for physical and visual cues on streets tha
 Most of the notes below have been taken from Cornell Local Roads Program's document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs).
 
 ## Road shoulders
-Paved shoulders provide benefits to bicyclists, pedestrians and motorists. They are an excellent way to provide the space needed to enable all users to “share the road” safely. They also extend pavement life, and allow for snow storage, vehicular breakdowns and school bus stops. The New York State Bike Route System includes many miles of paved shoulders along existing Routes 5, 9, 11 and 17, which have been designated as cross-state bike routes
+Paved shoulders provide benefits to bicyclists, pedestrians and motorists. They are an excellent way to provide the space needed to enable all users to “share the road” safely. They also extend pavement life, and allow for snow storage, vehicular breakdowns and school bus stops. The New York State Bike Route System includes many miles of paved shoulders along existing Routes 5, 9, 11 and 17, which have been designated as cross-state bike routes.On very low volume streets with good sight lines, traffic may be so light that pedestrians can walk in the street and sidewalks are unnecessary. 
+
+On rural roads where speeds are higher, a shoulder helps pedestrians walk a safe distance from the rest of traffic. Shoulders are an attractive option because they benefit all users by providing space for cyclists and pedestrians, as well as a margin of safety for the motorist.
 
 ## Bike lanes
 On low speed, medium to low volume roadways, bicyclists can safely share the roadway travel lanes with motorists. Wide curb (outside) lanes, 12-14 feet (approximately 4 meters), allow motorists and bicyclists to co-exist under these conditions.In urban areas with higher volumes of traffic, bike lanes should be considered. Bike lanes provide a dedicated, marked space on the road that helps bring awareness to drivers that bicyclists are to be expected as part of the traffic mix.
