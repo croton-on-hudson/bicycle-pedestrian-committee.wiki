@@ -4,9 +4,9 @@
 - NYC [lowered its speed limit to 25](https://www.roadandtrack.com/car-culture/a14500765/new-york-city-vision-zero/) in 2014.
 
 ## Speed limits in other areas of Westchester County
-- **Dobbs Ferry** has a [village-wide speed limits of 25 mph](https://www.ecode360.com/10566257?highlight=limits,speed%20limit,speed%20limits#10566257), indicating that the New York State rules do not preclude this.
-- **Sleepy Hollow** has reduced [village-wide speed limit to 25 mph](https://ecode360.com/15072077?highlight=limits,speed,speed%20limit,speed%20limits#15072077)
-- **Tarrytown** has reduced speed limits to [25 mph on a large number of streets](https://ecode360.com/10675826), and to 20 mph near schools.
+- **Dobbs Ferry** has a [village-wide speed limit of 25 mph](https://www.ecode360.com/10566257?highlight=limits,speed%20limit,speed%20limits#10566257), indicating that the New York State rules do not preclude this.
+- **Sleepy Hollow** also has a [village-wide speed limit of 25 mph](https://ecode360.com/15072077?highlight=limits,speed,speed%20limit,speed%20limits#15072077)
+- **Tarrytown** has reduced speed limits to [25 mph on a very large number of streets](https://ecode360.com/10675826), and to 20 mph near schools.
 - **Yorktown** has [reduced speed limits](https://www.ecode360.com/6853200?highlight=limit,limitations,limited,limits,speed,speed%20limit,speeding,speeding%20limitations) to 15 mph near schools, 25 mph near parks, and 25 mph on many other roads.
 - **Briarcliff Manor** has reduced speed limits to [10 mph and 15 mph near schools](https://www.ecode360.com/32437477?highlight=speed,speed%20limit,speed%20limits), [25 mph on Pleasantville Rd](https://www.ecode360.com/32437474?highlight=speed,speed%20limit,speed%20limits).
 - **Bedford** has a reduced speed limit of [10 mph within recreational areas](https://www.ecode360.com/6235851?highlight=limited,speed,speed%20limit,speed%20limitations#6235851), [lower speeds near scenic and historic areas](https://www.ecode360.com/6235514?highlight=speed%20limit,speed%20limits#6235514), [15 mph in parking lots](https://www.ecode360.com/6236781?highlight=limitation,speed#6236781), and they have coded that [pedestrians generally have priority](https://www.ecode360.com/6236782?highlight=limitation,speed).
