@@ -16,6 +16,7 @@
 - **Bedford** has a reduced speed limit of [10 mph within recreational areas](https://www.ecode360.com/6235851?highlight=limited,speed,speed%20limit,speed%20limitations#6235851), [lower speeds near scenic and historic areas](https://www.ecode360.com/6235514?highlight=speed%20limit,speed%20limits#6235514), [15 mph in parking lots](https://www.ecode360.com/6236781?highlight=limitation,speed#6236781), and they have coded that [pedestrians generally have priority](https://www.ecode360.com/6236782?highlight=limitation,speed).
 - **Pleasantville** has a reduced speed limit of [15 mph near schools](https://ecode360.com/10903036#10903036).
 - **Ossining** has reduced speed limits to [15 mph near the elementary school](https://www.ecode360.com/8410514?highlight=speed,speed%20limit,speed%20limits)
+- **Elmsford** imposes a [school zone speed limit of 15 mph](https://ecode360.com/8654740?highlight=limitation,limits,speed,speed%20limits).
 - **Greenburgh** (which includes the villages of Ardsley, Dobbs Ferry, Elmsford, Hastings, Irvington, and Tarrytown; as well as the hamlets of Fairview, Greenville, and Hartsdale) has reduced speed limits in all areas to [20 mph near schools](https://www.ecode360.com/6819621#6819621) and [25 mph on many roads](https://www.ecode360.com/6819620?highlight=speed%20limit,speed%20limits)
 
 ## Committee issues
