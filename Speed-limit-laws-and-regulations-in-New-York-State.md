@@ -1,8 +1,9 @@
 
-## Useful references
-
+## New York State speed limit restrictions
 - [An opinion by the NYS Comptroller from 1998](https://osc.state.ny.us/legal/1998/legalop/op98-23.htm) seems to suggest that villages cannot adopt village-wide speed limits below 30 mph, but can make exceptions for certain "linear" roads.
 - NYC [lowered its speed limit to 25](https://www.roadandtrack.com/car-culture/a14500765/new-york-city-vision-zero/) in 2014.
+
+## Speed limits in other areas of Westchester County
 - Dobbs Ferry speed limits are [25mph across the board]((https://ecode360.com/10566257)), indicating that the New York State rules do not preclude this.
 - [Tarrytown has reduced speed limits](https://ecode360.com/10675826) to 25 mph on a large number of streets, and to 20 mph near schools.
 - Yorktown has [reduced speed limits](https://www.ecode360.com/6853200?highlight=limit,limitations,limited,limits,speed,speed%20limit,speeding,speeding%20limitations) to 15mph near schools, 25mph near parks, and 25 mph on many other roads.
