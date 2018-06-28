@@ -5,6 +5,7 @@
 
 ## Speed limits in other areas of Westchester County
 - **Dobbs Ferry** has a [village-wide speed limit of 25 mph](https://www.ecode360.com/10566257?highlight=limits,speed%20limit,speed%20limits#10566257), and 20 mph near schools, indicating that the New York State rules do not preclude this.
+- **Hastings-on-Hudson** has a [village-wide speed limit of 25 mph](https://ecode360.com/10991030?highlight=speed#10991030) and 20 mph near the school zone on Farragut Avenue.
 - **Sleepy Hollow** also has a [village-wide speed limit of 25 mph](https://ecode360.com/15072077?highlight=limits,speed,speed%20limit,speed%20limits#15072077)
 - **Tarrytown** has reduced speed limits to [25 mph on a very large number of streets](https://ecode360.com/10675826), and to 20 mph near schools.
 - **Yorktown** has [reduced speed limits](https://www.ecode360.com/6853200?highlight=limit,limitations,limited,limits,speed,speed%20limit,speeding,speeding%20limitations) to 15 mph near schools, 25 mph near parks, and 25 mph on many other roads.
