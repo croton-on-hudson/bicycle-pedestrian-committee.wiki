@@ -1,7 +1,7 @@
 
 ## New York State speed limit restrictions
-- [An opinion by the NYS Comptroller from 1998](https://osc.state.ny.us/legal/1998/legalop/op98-23.htm) seems to suggest that villages cannot adopt village-wide speed limits below 30 mph, but can make exceptions for certain "linear" roads.  However, many villages have reduced speed limits below this, as noted below, so the validity of this opinion today is doubtful.
 - Cornell Local Roads Program's document titled, [Who set speed limits on local highways](http://www.clrp.cornell.edu/q-a/153-speed.html), states that New York State's Vehicle & Traffic Law, Article 39 gives villages, cities, and towns with populations over 50,000 the right to set their own speed limits.  To view this law, [click here to view the laws of New York State](http://public.leginfo.state.ny.us/lawssrch.cgi?NVLWO:), then click on "VAT", then click on "Article 39", then click on Section 1640.
+- [An opinion by the NYS Comptroller from 1998](https://osc.state.ny.us/legal/1998/legalop/op98-23.htm) seems to suggest that villages cannot adopt village-wide speed limits below 30 mph, but can make exceptions for certain "linear" roads.  However, many other law and code findings linked from this document clearly contradict such an interpretation.
 - NYC [lowered its speed limit to 25](https://www.roadandtrack.com/car-culture/a14500765/new-york-city-vision-zero/) in 2014.
 
 ## Speed limits in other areas of Westchester County
