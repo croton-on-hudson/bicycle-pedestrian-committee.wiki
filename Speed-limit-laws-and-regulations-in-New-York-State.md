@@ -1,6 +1,6 @@
 
 ## New York State speed limit restrictions
-- Cornell Local Roads Program's document titled, [Who set speed limits on local highways](http://www.clrp.cornell.edu/q-a/153-speed.html), states that New York State's [Vehicle & Traffic Law, Article 39](https://newyork.public.law/laws/n.y._vehicle_and_traffic_law_section_1640) gives villages, cities, and towns with populations over 50,000 the right to set their own speed limits.
+- Cornell Local Roads Program's document titled, "[Who set speed limits on local highways](http://www.clrp.cornell.edu/q-a/153-speed.html)", states that New York State's [Vehicle & Traffic Law, Article 39](https://newyork.public.law/laws/n.y._vehicle_and_traffic_law_section_1640) gives villages, cities, and towns with populations over 50,000 the right to set their own speed limits.
 - [An opinion by the NYS Comptroller from 1998](https://osc.state.ny.us/legal/1998/legalop/op98-23.htm) seems to suggest that villages cannot adopt village-wide speed limits below 30 mph, but can make exceptions for certain "linear" roads.  The focus of this opinion is New York State [Vehicle & Traffic Law, Article, 39, Section 1643](https://newyork.public.law/laws/n.y._vehicle_and_traffic_law_section_1643).  However, many other law and code findings linked from this document clearly contradict such an interpretation.
 - NYC [lowered its speed limit to 25](https://www.roadandtrack.com/car-culture/a14500765/new-york-city-vision-zero/) in 2014.
 
