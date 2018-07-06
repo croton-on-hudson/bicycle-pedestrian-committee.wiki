@@ -25,7 +25,10 @@ Despite this apparent restriction against reduced village-wide speed limits, som
 
 ### Nearby villages with reduced limits on only particular roads
 - the village of **Briarcliff Manor** has reduced speed limits to [10 mph and 15 mph near schools](https://www.ecode360.com/32437477?highlight=speed,speed%20limit,speed%20limits), [25 mph on Pleasantville Rd](https://www.ecode360.com/32437474?highlight=speed,speed%20limit,speed%20limits).
+- the village of **Harrison** has reduced speed limits to [25 mph on many specific roads](https://www.ecode360.com/8311024#8311024)
+- the village of **Larchmont** reduces speeds to [20 mph near schools](https://www.ecode360.com/7081452#7081452), [25 mph on several individual streets](https://www.ecode360.com/7081451?highlight=speed#7081451), and explicitly restricts the speed of bicycles to that which does not "endanger the property of another or the life or limb of any person"!
 - the village of **Pleasantville** has a reduced speed limit of [15 mph near schools](https://ecode360.com/10903036#10903036).
+- the village of **Scarsdale** has a reduced speed limit of [15 mph near schools](https://www.ecode360.com/6439665)
 
 ### Nearby towns with reduced limits on only particular roads
 - the town of **Bedford** has a reduced speed limit of [10 mph within recreational areas](https://www.ecode360.com/6235851?highlight=limited,speed,speed%20limit,speed%20limitations#6235851), [lower speeds near scenic and historic areas](https://www.ecode360.com/6235514?highlight=speed%20limit,speed%20limits#6235514), [15 mph in parking lots](https://www.ecode360.com/6236781?highlight=limitation,speed#6236781), and they have coded that [pedestrians generally have priority](https://www.ecode360.com/6236782?highlight=limitation,speed).
