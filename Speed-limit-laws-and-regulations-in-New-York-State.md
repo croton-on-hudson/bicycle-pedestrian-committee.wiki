@@ -11,7 +11,7 @@ Cornell Local Roads Program's document titled, "[Who set speed limits on local h
 
 Despite this apparent restriction against reduced village-wide speed limits, some of the village-wide speed limits listed below seem to defy this interpretation.  How they have managed to do this is an open question.
 
-## Speed limits in other areas of Westchester County
+## Speed limits in other municipalities in Westchester County
 
 ### Nearby villages with 25 mph speed limits throughout
 - Several of the villages within Greenburgh have 25 mph limits throughout:
