@@ -14,7 +14,7 @@ Despite this apparent restriction against reduced village-wide speed limits, som
 ## Speed limits in other municipalities in Westchester County
 
 ### Nearby villages with 25 mph speed limits throughout
-- Several of the villages within Greenburgh have 25 mph limits throughout:
+- Several of the villages within the town of Greenburgh have 25 mph limits throughout:
   - **Ardsley** has a [village-wide speed limit of 25 mph](https://www.ecode360.com/5113203?highlight=speed), and a school zone speed limit of 20 mph
   - **Dobbs Ferry** has a [village-wide speed limit of 25 mph](https://www.ecode360.com/10566257?highlight=limits,speed%20limit,speed%20limits#10566257), and 20 mph near schools.
   - **Hastings-on-Hudson** has a [village-wide speed limit of 25 mph](https://ecode360.com/10991030?highlight=speed#10991030) and 20 mph near the school zone on Farragut Avenue.
@@ -22,21 +22,21 @@ Despite this apparent restriction against reduced village-wide speed limits, som
 - **Sleepy Hollow** also has a [village-wide speed limit of 25 mph](https://ecode360.com/15072077?highlight=limits,speed,speed%20limit,speed%20limits#15072077)
 
 ### Nearby villages with reduced limits on only particular roads
-- the village of **Briarcliff Manor** has reduced speed limits to [10 mph and 15 mph near schools](https://www.ecode360.com/32437477?highlight=speed,speed%20limit,speed%20limits), [25 mph on Pleasantville Rd](https://www.ecode360.com/32437474?highlight=speed,speed%20limit,speed%20limits).
+- **Briarcliff Manor** has reduced speed limits to [10 mph and 15 mph near schools](https://www.ecode360.com/32437477?highlight=speed,speed%20limit,speed%20limits), [25 mph on Pleasantville Rd](https://www.ecode360.com/32437474?highlight=speed,speed%20limit,speed%20limits).
 - **Elmsford** imposes a [school zone speed limit of 15 mph](https://ecode360.com/8654740?highlight=limitation,limits,speed,speed%20limits).
 - **Harrison** has reduced speed limits to [25 mph on many specific roads](https://www.ecode360.com/8311024#8311024)
-- the village of **Larchmont** reduces speeds to [20 mph near schools](https://www.ecode360.com/7081452#7081452), [25 mph on several individual streets](https://www.ecode360.com/7081451?highlight=speed#7081451), and explicitly restricts the speed of bicycles to that which does not "endanger the property of another or the life or limb of any person"!
-- the village of **Pleasantville** has a reduced speed limit of [15 mph near schools](https://ecode360.com/10903036#10903036).
-- the village of **Scarsdale** has a reduced speed limit of [15 mph near schools](https://www.ecode360.com/6439665)
+- **Larchmont** reduces speeds to [20 mph near schools](https://www.ecode360.com/7081452#7081452), [25 mph on several individual streets](https://www.ecode360.com/7081451?highlight=speed#7081451), and explicitly restricts the speed of bicycles to that which does not "endanger the property of another or the life or limb of any person"!
+- **Pleasantville** has a reduced speed limit of [15 mph near schools](https://ecode360.com/10903036#10903036).
+- **Scarsdale** has a reduced speed limit of [15 mph near schools](https://www.ecode360.com/6439665)
 - **Tarrytown** has reduced speed limits to [25 mph on a very large number of streets](https://ecode360.com/10675826), and to 20 mph near schools.
 
 ### Nearby towns with reduced limits on only particular roads
-- the town of **Bedford** has a reduced speed limit of [10 mph within recreational areas](https://www.ecode360.com/6235851?highlight=limited,speed,speed%20limit,speed%20limitations#6235851), [lower speeds near scenic and historic areas](https://www.ecode360.com/6235514?highlight=speed%20limit,speed%20limits#6235514), [15 mph in parking lots](https://www.ecode360.com/6236781?highlight=limitation,speed#6236781), and they have coded that [pedestrians generally have priority](https://www.ecode360.com/6236782?highlight=limitation,speed).
-- the town of **Greenburgh** (which includes the villages of Ardsley, Dobbs Ferry, Elmsford, Hastings, Irvington, and Tarrytown; as well as the hamlets of Fairview, Greenville, and Hartsdale) has reduced speed limits to [20 mph near schools](https://www.ecode360.com/6819621#6819621) and [25 mph on many roads (https://www.ecode360.com/6819620?highlight=speed%20limit,speed%20limits).  Several of the villages within Greenburgh have reduced village-wide speed limits, as mentioned above.
-- the town of **Mt Pleasant**, including the villages of Pleasantville, Sleepy Hollow, and some of Briarcliff, limits speeds to [10 mph within commuter parking lots](https://www.ecode360.com/9606676?highlight=speed#9606676), explicitly prioritizes pedestrian traffic, and prohibits "[distracted driving](https://www.ecode360.com/32988778?highlight=speed)".
-- the town of **New Castle**, including the hamlets of Chappaqua and Millwood, has [speed limits of 25 mph on many roads](https://www.ecode360.com/11771849?highlight=speed,speed%20limit,speed%20limits), limits of [10 mph in parking lots](https://www.ecode360.com/11772007?highlight=limitation,speed#11772007), and [pedestrian traffic is given explicit priority](https://www.ecode360.com/11772008?highlight=limitation,speed).
-- the town of **Ossining** has reduced speed limits to [15 mph near the elementary school](https://www.ecode360.com/8410514?highlight=speed,speed%20limit,speed%20limits)
-- the town of **Yorktown** has [reduced speed limits](https://www.ecode360.com/6853200?highlight=limit,limitations,limited,limits,speed,speed%20limit,speeding,speeding%20limitations) to 15 mph near schools, 25 mph near parks, and 25 mph on many other roads.
+- **Bedford** has a reduced speed limit of [10 mph within recreational areas](https://www.ecode360.com/6235851?highlight=limited,speed,speed%20limit,speed%20limitations#6235851), [lower speeds near scenic and historic areas](https://www.ecode360.com/6235514?highlight=speed%20limit,speed%20limits#6235514), [15 mph in parking lots](https://www.ecode360.com/6236781?highlight=limitation,speed#6236781), and they have coded that [pedestrians generally have priority](https://www.ecode360.com/6236782?highlight=limitation,speed).
+- **Greenburgh** (which includes the villages of Ardsley, Dobbs Ferry, Elmsford, Hastings, Irvington, and Tarrytown; as well as the hamlets of Fairview, Greenville, and Hartsdale) has reduced speed limits to [20 mph near schools](https://www.ecode360.com/6819621#6819621) and [25 mph on many roads (https://www.ecode360.com/6819620?highlight=speed%20limit,speed%20limits).  Several of the villages within Greenburgh have reduced village-wide speed limits, as mentioned above.
+- **Mt Pleasant**, including the villages of Pleasantville, Sleepy Hollow, and some of Briarcliff, limits speeds to [10 mph within commuter parking lots](https://www.ecode360.com/9606676?highlight=speed#9606676), explicitly prioritizes pedestrian traffic, and prohibits "[distracted driving](https://www.ecode360.com/32988778?highlight=speed)".
+- **New Castle**, including the hamlets of Chappaqua and Millwood, has [speed limits of 25 mph on many roads](https://www.ecode360.com/11771849?highlight=speed,speed%20limit,speed%20limits), limits of [10 mph in parking lots](https://www.ecode360.com/11772007?highlight=limitation,speed#11772007), and [pedestrian traffic is given explicit priority](https://www.ecode360.com/11772008?highlight=limitation,speed).
+- **Ossining** has reduced speed limits to [15 mph near the elementary school](https://www.ecode360.com/8410514?highlight=speed,speed%20limit,speed%20limits)
+- **Yorktown** has [reduced speed limits](https://www.ecode360.com/6853200?highlight=limit,limitations,limited,limits,speed,speed%20limit,speeding,speeding%20limitations) to 15 mph near schools, 25 mph near parks, and 25 mph on many other roads.
 
 ## Speed limits in New York City
 - NYC [lowered its speed limit to 25](https://www.roadandtrack.com/car-culture/a14500765/new-york-city-vision-zero/) in 2014.
