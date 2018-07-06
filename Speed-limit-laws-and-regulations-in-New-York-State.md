@@ -17,18 +17,18 @@ Despite this apparent restriction against reduced village-wide speed limits, som
 - Several of the villages within Greenburgh have 25 mph limits throughout:
   - **Ardsley** has a [village-wide speed limit of 25 mph](https://www.ecode360.com/5113203?highlight=speed), and a school zone speed limit of 20 mph
   - **Dobbs Ferry** has a [village-wide speed limit of 25 mph](https://www.ecode360.com/10566257?highlight=limits,speed%20limit,speed%20limits#10566257), and 20 mph near schools.
-  - **Elmsford** imposes a [school zone speed limit of 15 mph](https://ecode360.com/8654740?highlight=limitation,limits,speed,speed%20limits).
   - **Hastings-on-Hudson** has a [village-wide speed limit of 25 mph](https://ecode360.com/10991030?highlight=speed#10991030) and 20 mph near the school zone on Farragut Avenue.
   - **Irvington** has established a [village-wide speed limit of 25 mph, and a school zone speed limit of 15 mph](https://www.ecode360.com/11800370?highlight=speed,speeding)
-  - **Tarrytown** has reduced speed limits to [25 mph on a very large number of streets](https://ecode360.com/10675826), and to 20 mph near schools.
 - **Sleepy Hollow** also has a [village-wide speed limit of 25 mph](https://ecode360.com/15072077?highlight=limits,speed,speed%20limit,speed%20limits#15072077)
 
 ### Nearby villages with reduced limits on only particular roads
 - the village of **Briarcliff Manor** has reduced speed limits to [10 mph and 15 mph near schools](https://www.ecode360.com/32437477?highlight=speed,speed%20limit,speed%20limits), [25 mph on Pleasantville Rd](https://www.ecode360.com/32437474?highlight=speed,speed%20limit,speed%20limits).
-- the village of **Harrison** has reduced speed limits to [25 mph on many specific roads](https://www.ecode360.com/8311024#8311024)
+- **Elmsford** imposes a [school zone speed limit of 15 mph](https://ecode360.com/8654740?highlight=limitation,limits,speed,speed%20limits).
+- **Harrison** has reduced speed limits to [25 mph on many specific roads](https://www.ecode360.com/8311024#8311024)
 - the village of **Larchmont** reduces speeds to [20 mph near schools](https://www.ecode360.com/7081452#7081452), [25 mph on several individual streets](https://www.ecode360.com/7081451?highlight=speed#7081451), and explicitly restricts the speed of bicycles to that which does not "endanger the property of another or the life or limb of any person"!
 - the village of **Pleasantville** has a reduced speed limit of [15 mph near schools](https://ecode360.com/10903036#10903036).
 - the village of **Scarsdale** has a reduced speed limit of [15 mph near schools](https://www.ecode360.com/6439665)
+- **Tarrytown** has reduced speed limits to [25 mph on a very large number of streets](https://ecode360.com/10675826), and to 20 mph near schools.
 
 ### Nearby towns with reduced limits on only particular roads
 - the town of **Bedford** has a reduced speed limit of [10 mph within recreational areas](https://www.ecode360.com/6235851?highlight=limited,speed,speed%20limit,speed%20limitations#6235851), [lower speeds near scenic and historic areas](https://www.ecode360.com/6235514?highlight=speed%20limit,speed%20limits#6235514), [15 mph in parking lots](https://www.ecode360.com/6236781?highlight=limitation,speed#6236781), and they have coded that [pedestrians generally have priority](https://www.ecode360.com/6236782?highlight=limitation,speed).
