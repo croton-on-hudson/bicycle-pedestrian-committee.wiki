@@ -47,7 +47,7 @@ The current village code states:
 - **Yorktown** has [reduced speed limits](https://www.ecode360.com/6853200?highlight=limit,limitations,limited,limits,speed,speed%20limit,speeding,speeding%20limitations) to 15 mph near schools, 25 mph near parks, and 25 mph on many other roads.
 
 ## Speed limits in New York City
-- NYC [lowered its speed limit to 25](https://www.roadandtrack.com/car-culture/a14500765/new-york-city-vision-zero/) in 2014 as part of the international [Vision Zero](https://en.wikipedia.org/wiki/Vision_Zero) initiative.
+- NYC [lowered its speed limit to 25](https://www.roadandtrack.com/car-culture/a14500765/new-york-city-vision-zero/) in 2014 as part of the international [Vision Zero](https://en.wikipedia.org/wiki/Vision_Zero) initiative, whose founding principle is that "life and health can never be exchanged for other benefits within the society".
 
 ## Committee issues
 View [issues the committee is involved with related to speed limit law](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=is%3Aopen+label%3Aspeeding) in the village
