@@ -1,7 +1,7 @@
 
-## New York State speed limit restrictions
+It seems relatively clear that New York State law (i.e. [Vehicle & Traffic Law, Article 39, Section 1643](https://newyork.public.law/laws/n.y._vehicle_and_traffic_law_section_1643) ) generally prohibits villages from setting village-wide speed limits below 30 mph, but allows reduced limits to 25 mph on individual streets (so-called "linear" streets).  However, many nearby villages have been able to reduce their speed limits to 25 mph throughout.
 
-It seems relatively clear that New York State law (i.e. [Vehicle & Traffic Law, Article 39, Section 1643](https://newyork.public.law/laws/n.y._vehicle_and_traffic_law_section_1643) ) generally prohibits villages from setting village-wide speed limits below 30 mph, but allows reduced limits to 25 mph on individual streets (so-called "linear" streets).
+## New York State speed limit restrictions
 
 [An opinion by the NYS Comptroller from 1998](https://osc.state.ny.us/legal/1998/legalop/op98-23.htm) states that villages cannot adopt village-wide speed limits below 30 mph, but can make exceptions for particular roads, on a case-by-case basis.  The focus of this opinion is Section 1643 of the Vehicle & Traffic Law:
 > Based on the language of the statute which provides that no speed limit of less than thirty m.p.h. may be applicable "throughout" a village, it is clear that section 1643 prohibits a village-wide speed limit of less than thirty m.p.h. [...] Accordingly, a village has no authority under section 1643 to impose a village-wide maximum speed limit of twenty-five m.p.h.
@@ -9,7 +9,15 @@ It seems relatively clear that New York State law (i.e. [Vehicle & Traffic Law, 
 Cornell Local Roads Program's document titled, "[Who set speed limits on local highways](http://www.clrp.cornell.edu/q-a/153-speed.html)", states that New York State's [Vehicle & Traffic Law, Article 39](https://newyork.public.law/laws/n.y._vehicle_and_traffic_law_section_1640) gives villages, cities, and towns with populations over 50,000 the right to set their own speed limits.  However, in response to an inquiry, Director David P. Orr of Cornell Local Roads Program cited section 1643 and clarified that villages can only set speed limits to 25 on specific roads, not village-wide.  He also advised:
 > Please note that the speed limit should only be applied after a proper study of the speed and conditions on the street. An artificially lowered speed limit may lead to violations and ignoring of speed limits in other places where the limit may be critical.
 
-Despite this apparent restriction against reduced village-wide speed limits, some of the village-wide speed limits listed below seem to defy this interpretation.  How they have managed to do this is an open question.
+Despite this apparent restriction against reduced village-wide speed limits, some of the village-wide speed limits listed below defy this interpretation.  How they have managed to do this is an open question.
+
+## Speed limits in Croton-on-Hudson
+The current village code states:
+- boats are restricted to [five nautical miles per hour](https://www.ecode360.com/9142543?highlight=speed#9142543)
+- only 4 streets have [reduced speed limits of 25 mph](https://www.ecode360.com/9144417): Croton Point Ave, Elliott Way, Half Moon Bay Dr, and Hudson River Dr
+- 4 short streets have [reduced school zone speed limits of 15 mph](maps.google.co) on the roads directly to/from PVC middle school (Glen Pl and Larkin Pl) and CET elementary school (Hughes St and Gerstein St), but no such school zone near the high school or other streets where children commonly walk to school
+- Rt. 9 and the northernmost section of Rt. 9A have designated speed limits above the general village limit (55 and 40 respectively).
+- speeds are limited to [10 mph within parking lots of recreational facilities](https://www.ecode360.com/9143264?highlight=speed) (parks, playgrounds, beaches, etc) 
 
 ## Speed limits in other municipalities in Westchester County
 
