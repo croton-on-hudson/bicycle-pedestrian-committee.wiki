@@ -17,7 +17,7 @@ The current village code states:
 - only 4 streets have [reduced speed limits of 25 mph](https://www.ecode360.com/9144417): Croton Point Ave, Elliott Way, Half Moon Bay Dr, and Hudson River Dr
 - only 4 short streets have [reduced school zone speed limits of 15 mph](maps.google.co) on the roads directly to/from PVC middle school (Glen Pl and Larkin Pl) and CET elementary school (Hughes St and Gerstein St), but no such school zone near the high school or other streets where children commonly walk to school
 - speeds are limited to [10 mph within parking lots of recreational facilities](https://www.ecode360.com/9143264?highlight=speed) (parks, playgrounds, beaches, etc) 
-- Rt. 9 and the northernmost section of Rt. 9A have designated speed limits above the general village limit (55 and 40 respectively).
+- Rt. 9 and the northernmost section of Rt. 9A have designated speed limits above the general village limit (55 and 40 mph respectively).
 
 ## Speed limits in other municipalities in Westchester County
 
