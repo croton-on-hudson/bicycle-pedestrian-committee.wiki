@@ -1,4 +1,4 @@
-## Accident Statistics
+## Accident aggregate statistics
 The data below was obtained by the committee via Freedom of Information Law (FOIL) requests.
 
 Note: 2018 data only goes up to July 1st.
