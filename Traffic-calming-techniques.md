@@ -89,3 +89,7 @@ Curb ramps provide access between the sidewalk and roadway for people using whee
 
 ## References
 - Cornell Local Roads Program's document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs) outlines a variety of traffic calming techniques (starting on page 30).
+
+## Committee issues
+View [issues the committee is involved with related to traffic calming](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=is%3Aopen+label%3A%22traffic+calming%22) in the village
+
