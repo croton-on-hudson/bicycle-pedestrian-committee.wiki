@@ -8,3 +8,7 @@ Note: 2018 data only goes up to July 1st.
 | Pedestrians | 5    | 7    | 6    | 0    |
 | Bicyclists  | 1    | 3    | 3    | 2    |
 | Total       | 6    | 10   | 9    | 2    |
+
+## Committee issues
+View [issues the committee is involved with related to accidents](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=is%3Aopen+label%3Aaccidents) in the village
+
