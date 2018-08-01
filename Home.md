@@ -5,6 +5,7 @@ This is a space for collaborative documentation of ideas, problems, and referenc
 - [[Speed limit laws and regulations in New York State]]
 - [[Bicycle helmets and safety]]
 - [[Traffic calming techniques]]
+- [[A history of bicycle and pedestrian accidents]]
 
 ## Project board
 We also maintain a project board to track the status of the issues and ideas we discuss, and how they are progressing from idea to completion.
