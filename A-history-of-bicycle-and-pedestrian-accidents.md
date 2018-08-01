@@ -1,5 +1,7 @@
-## Statistics
-2018 data below only goes up to July 1st.
+## Accident Statistics
+The data below was obtained by the committee via Freedom of Information Law (FOIL) requests.
+
+Note: 2018 data only goes up to July 1st.
 
 | Accidents   | 2015 | 2016 | 2017 | 2018 |
 | :----       | ---: | ---: | ---: | ---: |
