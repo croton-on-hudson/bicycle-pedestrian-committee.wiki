@@ -1,6 +1,6 @@
 This document describes design ideas for physical and visual cues on streets that encourage people to drive more slowly or simply divert around a particular area. The design of the roadway results in the desired effect (increased safety) without relying on compliance with traffic control devices such as signals or signs and without enforcement.
 
-Most of the notes below have been taken from Cornell Local Roads Program's document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs).
+Many of the notes below have been taken from Cornell Local Roads Program's document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs).
 
 ## Road shoulders
 Paved shoulders provide benefits to bicyclists, pedestrians and motorists. They are an excellent way to provide the space needed to enable all users to “share the road” safely. They also extend pavement life, and allow for snow storage, vehicular breakdowns and school bus stops. The New York State Bike Route System includes many miles of paved shoulders along existing Routes 5, 9, 11 and 17, which have been designated as cross-state bike routes.On very low volume streets with good sight lines, traffic may be so light that pedestrians can walk in the street and sidewalks are unnecessary. 
