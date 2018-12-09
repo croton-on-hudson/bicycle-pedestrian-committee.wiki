@@ -48,7 +48,10 @@ Smaller neighborhood roundabouts, called mini-circles, can be used in place of 4
 ## Chokers
 ![chokers](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/chokers.png?raw=true)
 
-Chokers are curb extensions that narrow a street by widening its sidewalks or planting strips, effectively creating a pinch point along the street. Chokers can have a dramatic effect by reducing a two-lane street to one lane at the choker point (or two narrow lanes), requiring motorists to yield to each other or slow down. This kind of design is usually only appropriate for low-volume, low-speed streets. Be careful to accommodate bikes through the area as the chokers may push bikes onto the sidewalk or into traffic.
+Chokers are curb extensions that narrow a street by widening its sidewalks, planting strips, or placing other obstacles for cars, effectively creating a pinch point along the street. Chokers can have a dramatic effect by reducing a two-lane street to one lane at the choker point (or two narrow lanes), requiring motorists to yield to each other or slow down. This kind of design is usually only appropriate for low-volume, low-speed streets. Be careful to accommodate bikes through the area as the chokers may push bikes onto the sidewalk or into traffic.
+
+## Temporary barriers
+Temporary barriers have been used in the UK near schools to block traffic during peak hours.  See [this video](https://twitter.com/BBCRadioSolent/status/1069621640944934914)
 
 ## Crosswalks
 ![raised crosswalk](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/crosswalk_raised.png?raw=true)
