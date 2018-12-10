@@ -64,6 +64,8 @@ By definition a crosswalk is the natural extension of opposing sidewalks and doe
 Marked crosswalks are desirable at some high pedestrian volume locations (often in conjunction with other measures) to guide pedestrians along a preferred walking path. In some cases, they can be raised and installed in conjunction with other enhancements that physically reinforce crosswalks and reduce vehicle speeds. It is also sometimes useful to supplement crosswalk markings with warning signs for motorists. 
 
 ## Speed tables
+![speed table](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/speed_table.png?raw=true)
+
 A speed table is a term used to describe a very long and broad speed hump, or a flat-topped speed hump. Sometimes a pedestrian crossing is provided in the flat portion of the speed table. Speed tables can be used in combination with curb extensions where parking exists.
 
 ## Midblock crossings
