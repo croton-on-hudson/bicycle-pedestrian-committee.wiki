@@ -1,13 +1,26 @@
-##### Table of Contents  
-[Road shoulders](#road_shoulders)  
-[Bike lanes](#bike_lanes)  
+##### Table of Contents
+[Road shoulders](#road-shoulders)
+[Bike lanes](#bike-lanes)
+[Shared lane markings](#shared-lane-markings-aka-sharrows)
+[Sidewalks](#sidewalks)
+[Driveways](#driveways)
+[Reducing curb radii](#reducing-curb-radii)
+[Roundabouts](#roundabouts)
+[Chokers](#chokers)
+[Temporary barriers](#temporary-barriers)
+[Crosswalks](#crosswalks)
+[Speed tables](#speed-tables)
+[Midblock crossings](#midblock-crossings)
+[Crossing islands](#crossing-islands)
+[Curb extensions](##curb-extensions-aka-bulb-outs-or-neck-downs)
+[Curb ramps](#curb-ramps)
 
 This document describes design ideas for physical and visual cues on streets that encourage people to drive more slowly or simply divert around a particular area. The design of the roadway results in the desired effect (increased safety) without relying on compliance with traffic control devices such as signals or signs and without enforcement.
 
 Many of the notes below have been taken from Cornell Local Roads Program's great document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs).
 
 ## Road shoulders
-Paved shoulders provide benefits to bicyclists, pedestrians and motorists. They are an excellent way to provide the space needed to enable all users to “share the road” safely. They also extend pavement life, and allow for snow storage, vehicular breakdowns and school bus stops. The New York State Bike Route System includes many miles of paved shoulders along existing Routes 5, 9, 11 and 17, which have been designated as cross-state bike routes.On very low volume streets with good sight lines, traffic may be so light that pedestrians can walk in the street and sidewalks are unnecessary. 
+Paved shoulders provide benefits to bicyclists, pedestrians and motorists. They are an excellent way to provide the space needed to enable all users to “share the road” safely. They also extend pavement life, and allow for snow storage, vehicular breakdowns and school bus stops. The New York State Bike Route System includes many miles of paved shoulders along existing Routes 5, 9, 11 and 17, which have been designated as cross-state bike routes.On very low volume streets with good sight lines, traffic may be so light that pedestrians can walk in the street and [sidewalks](#sidewalks) are unnecessary. 
 
 On rural roads where speeds are higher, a shoulder helps pedestrians walk a safe distance from the rest of traffic. Shoulders are an attractive option because they benefit all users by providing space for cyclists and pedestrians, as well as a margin of safety for the motorist.
 
@@ -17,7 +30,7 @@ On low speed, medium to low volume roadways, bicyclists can safely share the roa
 ## Shared lane markings (a.k.a. "sharrows")
 ![sharrows](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/sharrows.png?raw=true)
 
-Painted signs on the pavement indicating cyclists' position on the road.  The cyclist’s proper lane position is guided from the shared lane marking on a street that is not wide enough to accommodate bike lanes
+Painted signs on the pavement indicating cyclists' position on the road.  The cyclist’s proper lane position is guided from the shared lane marking on a street that is not wide enough to accommodate [bike lanes](#bike-lanes).
 
 ## Sidewalks
 Sidewalks and walkways are “pedestrian lanes” that provide people with space to travel within the public right-of-way while separated from roadway vehicles. Sidewalks are associated with significant reductions in pedestrian collisions with motor vehicles. As volume increases, sidewalks become necessary to safely accommodate pedestrian traffic.
@@ -26,19 +39,19 @@ The Americans with Disabilities Act (ADA) and the NYSDOT mandate a five-foot min
 
 ![zones of a sidewalk](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/sidewalk_zones.png?raw=true)
 
-Pedestrians should be separated from vehicular traffic as much as possible. A physical barrier (i.e. a curb) or a minimum five-foot separation is desirable. The closer the sidewalk (and therefore the pedestrian) will be to the roadway, the wider the sidewalk should be. Separating features can include a planting strip, a row of parked cars or just a shoulder or bike lane. Sidewalks should have continuous surfaces with no tripping hazards or obstacles.Figure 21 - Zones within the sidewalk corridorThe sidewalk corridor extends from the edge of the roadway to the edge of the right-of-way and is divided into curb, furniture, pedestrian and frontage zones to separate its conflicting functions.
+Pedestrians should be separated from vehicular traffic as much as possible. A physical barrier (i.e. a curb) or a minimum five-foot separation is desirable. The closer the sidewalk (and therefore the pedestrian) will be to the roadway, the wider the sidewalk should be. Separating features can include a planting strip, a row of parked cars or just a [shoulders](#road-shoulders) or [bike lane](#bike-lanes). Sidewalks should have continuous surfaces with no tripping hazards or obstacles.Figure 21 - Zones within the sidewalk corridorThe sidewalk corridor extends from the edge of the roadway to the edge of the right-of-way and is divided into curb, furniture, pedestrian and frontage zones to separate its conflicting functions.
 
-Though often discussed, as a general rule of thumb, it is not a good idea to encourage bicycling on sidewalks. Bicyclists on sidewalks tend to assume a false sense of security when in fact they are more at risk of a collision with a vehicle at driveway and side street intersections. Sidewalks are designed and intended primarily for pedestrians although exceptions may be made to accommodate bicyclists through a particularly difficult area. Additionally, some communities permit children under ten to bicycle on sidewalks due to their developmental limitations.
+Though often discussed, as a general rule of thumb, it is not a good idea to encourage bicycling on sidewalks. Bicyclists on sidewalks tend to assume a false sense of security when in fact they are more at risk of a collision with a vehicle at [driveways](#driveways) and side street intersections. Sidewalks are designed and intended primarily for pedestrians although exceptions may be made to accommodate bicyclists through a particularly difficult area. Additionally, some communities permit children under ten to bicycle on sidewalks due to their developmental limitations.
 
 ## Driveways
-Several driveway designs may cause safety and access problems for pedestrians, including excessively wide and/or sloped driveways, driveways with large turning radii, multiple adjacent driveways, poorly defined driveways and driveways in areas where motorist attention is focused on finding a gap in congested traffic. In addition, driveways without a level sidewalk landing may not comply with ADA standards.
+Several driveway designs may cause safety and access problems for pedestrians, including excessively wide and/or sloped driveways, driveways with large turning radii, multiple adjacent driveways, poorly defined driveways and driveways in areas where motorist attention is focused on finding a gap in congested traffic. In addition, driveways without a level [sidewalks](#sidewalks) landing may not comply with ADA standards.
 
 Examples of driveway improvements include narrowing or closing driveways, tightening turning radii, converting driveways to right-in only or right-out only movements, and providing median dividers on wide driveways.
 
 ## Reducing curb radii
 ![reduced curb radii](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/curb_radii_reduced.png?raw=true)
 
-One of the common pedestrian crash types involves a pedestrian struck by a right-turning vehicle at an intersection. A wide curb radius typically results in high-speed turning movements by motorists. Reconstructing the turning radius to a tighter turn will reduce turning speeds, shorten the crossing distance for pedestrians, and also improve sight distance between pedestrians and motorists.Nearby land users and types of road users should be considered when designing an intersection so that curb radii are sized appropriately. If a curb radius is made too small, large trucks or buses may ride over the curb, placing pedestrians in danger.
+One of the common pedestrian crash types involves a pedestrian struck by a right-turning vehicle at an intersection. A wide [curb radius](#reducing-curb-radii) typically results in high-speed turning movements by motorists. Reconstructing the turning radius to a tighter turn will reduce turning speeds, shorten the crossing distance for pedestrians, and also improve sight distance between pedestrians and motorists.Nearby land users and types of road users should be considered when designing an intersection so that curb radii are sized appropriately. If a curb radius is made too small, large trucks or buses may ride over the curb, placing pedestrians in danger.
 
 ## Roundabouts
 ![modterm 5-way roundabout](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/roundabout_modern_5_way.png?raw=true)
@@ -52,7 +65,7 @@ Smaller neighborhood roundabouts, called mini-circles, can be used in place of 4
 ## Chokers
 ![chokers](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/chokers.png?raw=true)
 
-Chokers are curb extensions that narrow a street by widening its sidewalks, planting strips, or placing other obstacles for cars, effectively creating a pinch point along the street. Chokers can have a dramatic effect by reducing a two-lane street to one lane at the choker point (or two narrow lanes), requiring motorists to yield to each other or slow down. This kind of design is usually only appropriate for low-volume, low-speed streets. Be careful to accommodate bikes through the area as the chokers may push bikes onto the sidewalk or into traffic.
+Chokers are [curb extensions](##curb-extensions-aka-bulb-outs-or-neck-downs) that narrow a street by widening its [sidewalks](#sidewalks), planting strips, or placing other obstacles for cars, effectively creating a pinch point along the street. Chokers can have a dramatic effect by reducing a two-lane street to one lane at the choker point (or two narrow lanes), requiring motorists to yield to each other or slow down. This kind of design is usually only appropriate for low-volume, low-speed streets. Be careful to accommodate bikes through the area as the chokers may push bikes onto the sidewalk or into traffic.
 
 ## Temporary barriers
 ![folding bollards](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/folding_bollards.png?raw=true)
@@ -61,7 +74,7 @@ Temporary barriers, known as bollards, have been used in the UK near schools to 
 ## Crosswalks
 ![raised crosswalk](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/crosswalk_raised.png?raw=true)
 
-By definition a crosswalk is the natural extension of opposing sidewalks and does not need to be marked to be considered as such. In New York State, motor vehicles are required to yield to pedestrians in the crosswalk whether or not it is marked on the roadway. However, many motorists are not aware of this.
+By definition a crosswalk is the natural extension of opposing [sidewalks](#sidewalks) and does not need to be marked to be considered as such. In New York State, motor vehicles are required to yield to pedestrians in the crosswalk whether or not it is marked on the roadway. However, many motorists are not aware of this.
 
 ![well-marked crosswalk](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/crosswalk_well_marked.png?raw=true)
 
@@ -70,7 +83,7 @@ Marked crosswalks are desirable at some high pedestrian volume locations (often 
 ## Speed tables
 ![speed table](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/speed_table.png?raw=true)
 
-A speed table is a term used to describe a very long and broad speed hump, or a flat-topped speed hump. Sometimes a pedestrian crossing is provided in the flat portion of the speed table. Speed tables can be used in combination with curb extensions where parking exists.
+A speed table is a term used to describe a very long and broad speed hump, or a flat-topped speed hump. Sometimes a pedestrian crossing is provided in the flat portion of the speed table. Speed tables can be used in combination with [curb extensions](##curb-extensions-aka-bulb-outs-or-neck-downs) where parking exists.
 
 ## Midblock crossings
 Pedestrians are sensitive to out-of-the-way travel, and reasonable accommodation should be made to make crossings both convenient and safe at locations with adequate visibility. With this in mind, it may be necessary to provide a crossing for pedestrians at midblock as opposed to an intersection. 
@@ -80,21 +93,21 @@ At specific locations where intersections are spaced relatively far apart or sub
 ##Crossing islands
 ![crossing island](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/crossing_island_in_center.png?raw=true)
 
-Crossing islands, also known as center islands, refuge islands, pedestrian islands, or median slow points, are islands placed in the center of the street at intersections or mid-block to help protect crossing pedestrians from motor vehicles. Center crossing islands allow pedestrians to deal with only one direction of traffic at a time. Pedestrians can stop partway across the street and wait for an adequate gap in traffic before crossing the second half of the street. Where mid-block or intersection crosswalks are installed at uncontrolled locations (i.e., where no traffic signals or stop signs exist), crossing islands should be considered as a supplement to the crosswalk, especially in multi-lane roadways. Crosswalk signs at the crossing and signs in advance of the crossing should be installed.
+Crossing islands, also known as center islands, refuge islands, pedestrian islands, or median slow points, are islands placed in the center of the street at intersections or [mid-block](#midblock-crossings) to help protect crossing pedestrians from motor vehicles. Center crossing islands allow pedestrians to deal with only one direction of traffic at a time. Pedestrians can stop partway across the street and wait for an adequate gap in traffic before crossing the second half of the street. Where mid-block or intersection [crosswalks](#crosswalks) are installed at uncontrolled locations (i.e., where no traffic signals or stop signs exist), crossing islands should be considered as a supplement to the crosswalk, especially in multi-lane roadways. Crosswalk signs at the crossing and signs in advance of the crossing should be installed.
 
-If there is enough width, center crossing islands and curb extensions can be used together to create a highly improved pedestrian crossing. Detectable warnings are needed at cut-throughs to identify the pedestrian refuge area to the visually impaired. This kind of facility has been demonstrated to significantly decrease the percentage of pedestrian crashes.
+If there is enough width, center crossing islands and [curb extensions](##curb-extensions-aka-bulb-outs-or-neck-downs) can be used together to create a highly improved pedestrian crossing. Detectable warnings are needed at cut-throughs to identify the pedestrian refuge area to the visually impaired. This kind of facility has been demonstrated to significantly decrease the percentage of pedestrian crashes.
 
 ## Curb extensions (a.k.a. bulb-outs or neck-downs)
 ![curb extension](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/curb_extension.png?raw=true)
 
-Curb extensions, also known as bulb-outs or neck-downs, extend the sidewalk or curb line out into the parking lane, reducing the effective street width. They significantly improve pedestrian crossings by reducing the crossing distance, visually and physically narrowing the roadway, improving the ability of pedestrians and motorists to see each other and reducing the time that pedestrians are in the street.
+Curb extensions, also known as bulb-outs or neck-downs, extend the [sidewalk](#sidewalks) or curb line out into the parking lane, reducing the effective street width. They significantly improve pedestrian crossings by reducing the crossing distance, visually and physically narrowing the roadway, improving the ability of pedestrians and motorists to see each other and reducing the time that pedestrians are in the street.
 
-Curb extensions placed at an intersection essentially prevent motorists from parking in or too close to a crosswalk or from blocking a curb ramp or crosswalk. Motor vehicles parked too close to corners present a threat to safety by blocking sightlines, obscuring visibility of pedestrians and other vehicles, and making turns particularly difficult for emergency vehicles and trucks. Motorists are encouraged to travel more slowly at intersections or mid-block locations with curb extensions, as the restricted street width serves as a visual cue. Turning speeds at intersections can be reduced by curb extensions with tight curb radii. These extensions also provide additional space for curb ramps and for level sidewalks where existing space is limited.
+Curb extensions placed at an intersection essentially prevent motorists from parking in or too close to a [crosswalk](#crosswalks) or from blocking a [curb ramps](#curb-ramps) or crosswalk. Motor vehicles parked too close to corners present a threat to safety by blocking sightlines, obscuring visibility of pedestrians and other vehicles, and making turns particularly difficult for emergency vehicles and trucks. Motorists are encouraged to travel more slowly at intersections or [mid-block](#midblock-crossings) locations with curb extensions, as the restricted street width serves as a visual cue. Turning speeds at intersections can be reduced by curb extensions with tight [curb radii](#reducing-curb-radii). These extensions also provide additional space for curb ramps and for level sidewalks where existing space is limited.
 
 ## Curb ramps
 ![curb ramp](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/curb_ramp.png?raw=true)
 
-Curb ramps provide access between the sidewalk and roadway for people using wheelchairs, strollers, walkers, crutches, handcarts, bicycles, and also for seniors and other pedestrians with mobility impairments who have trouble stepping up and down high curbs. Curb ramps must be installed at all intersections and mid-block locations where pedestrian crossings exist, as mandated by Federal legislation (1973 Rehabilitation Act and the ADA1990).
+Curb ramps provide access between the [sidewalk](#sidewalks) and roadway for people using wheelchairs, strollers, walkers, crutches, handcarts, bicycles, and also for seniors and other pedestrians with mobility impairments who have trouble stepping up and down high curbs. Curb ramps must be installed at all intersections and [mid-block](#midblock-crossings) locations where pedestrian crossings exist, as mandated by Federal legislation (1973 Rehabilitation Act and the ADA1990).
 
 
 ## References
