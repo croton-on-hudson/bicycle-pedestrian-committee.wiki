@@ -1,3 +1,7 @@
+##### Table of Contents  
+[Road shoulders](#road_shoulders)  
+[Bike lanes](#bike_lanes)  
+
 This document describes design ideas for physical and visual cues on streets that encourage people to drive more slowly or simply divert around a particular area. The design of the roadway results in the desired effect (increased safety) without relying on compliance with traffic control devices such as signals or signs and without enforcement.
 
 Many of the notes below have been taken from Cornell Local Roads Program's great document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs).
