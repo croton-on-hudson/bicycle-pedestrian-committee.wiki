@@ -145,6 +145,8 @@ A road diet, also called a lane reduction or road rechannelization, is a techniq
 
 Road diets can be low cost if planned in conjunction with reconstruction or pavement overlay projects, since a road diet mostly consists of reallocating roadway space with restriping.
 
+The [Federal Highway Administration](https://safety.fhwa.dot.gov/road_diets/resources/) heavily promotes road diets with free training and many online resources.
+
 ## References
 - Cornell Local Roads Program's document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs) outlines a variety of traffic calming techniques (starting on page 30).
 - Safe Routes to School Online Guide - [Tools to Reduce Crossing Distances for Pedestrians](http://guide.saferoutesinfo.org/engineering/tools_to_reduce_crossing_distances_for_pedestrians.cfm)
