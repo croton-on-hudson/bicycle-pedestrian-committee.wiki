@@ -14,6 +14,7 @@
 * [Crossing islands](#crossing-islands)
 * [Curb extensions](##curb-extensions-aka-bulb-outs-or-neck-downs)
 * [Curb ramps](#curb-ramps)
+* [Road diets](#road-diets)
 
 This document describes design ideas for physical and visual cues on streets that encourage people to drive more slowly or simply divert around a particular area. The design of the roadway results in the desired effect (increased safety) without relying on compliance with traffic control devices such as signals or signs and without enforcement.
 
@@ -82,7 +83,26 @@ By definition a crosswalk is the natural extension of opposing [sidewalks](#side
 
 ![well-marked crosswalk](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/crosswalk_well_marked.png?raw=true)
 
-Marked crosswalks are desirable at some high pedestrian volume locations (often in conjunction with other measures) to guide pedestrians along a preferred walking path. In some cases, they can be raised and installed in conjunction with other enhancements that physically reinforce crosswalks and reduce vehicle speeds. It is also sometimes useful to supplement crosswalk markings with warning signs for motorists. 
+Marked crosswalks are desirable at some high pedestrian volume locations (often in conjunction with other measures) to guide pedestrians along a preferred walking path. However, marked pedestrian crosswalks, in and of themselves, do not slow traffic or reduce pedestrian crashes.  In some cases, they can be raised and installed in conjunction with other enhancements that physically reinforce crosswalks and reduce vehicle speeds. It is also sometimes useful to supplement crosswalk markings with warning signs for motorists. 
+
+It may be helpful to install marked crosswalks at signalized intersections or locations where crosswalks are typically marked, at key crossings in neighborhoods with designated school walking routes, and at certain types of uncontrolled crossings.
+
+There are several reasons to install marked crosswalks, including:
+* To indicate a preferred pedestrian crossing location.
+* To alert drivers to an often-used pedestrian crossing.
+* To indicate school walking routes.
+
+Marked crosswalks at uncontrolled locations must be carefully selected and designed to ensure that they enhance, rather than reduce, pedestrian safety. In some circumstances marked crosswalks should not be installed unless supplemental measures are taken to reduce traffic speeds, shorten crossing distances, enhance driver awareness, and/or provide an active warning of pedestrian presence.
+
+Marked crosswalks alone (without other substantial treatments) should not be installed across uncontrolled roadways where the speed limit exceeds 40 mph or either:
+* The roadway has four or more lanes of travel without a raised median or pedestrian refuge island and an ADT of 12,000 vehicles per day or greater; or
+* The roadway has four or more lanes of travel with a raised median or pedestrian refuge island and an ADT of 15,000 vehicles per day or greater.
+
+Note: The wording above complies with the 2013 Traffic Control Device Handbook, Chapter 13.” The exact wording in the 2009 MUTCD on this issue is currently worded slightly differently and is being considered for revision by FHWA.
+
+Marked crosswalks generally should be designed to minimize crossing distances and should be straight and in line with the sidewalk ramps to make them easier for children and adults with visual and/or physical impairments to navigate.
+
+In many cases, crosswalk enhancements including raised median islands, traffic and pedestrian signals and/or street lighting may also be needed. More substantial improvements are typically needed on high-volume multilane roads.
 
 Additional guidance for crosswalks:
 * [A discussion of the best practices for crosswalk marking and signage](http://guide.saferoutesinfo.org/engineering/marked_crosswalks.cfm).
@@ -109,7 +129,7 @@ If there is enough width, center crossing islands and [curb extensions](##curb-e
 ## Curb extensions (a.k.a. bulb-outs or neck-downs)
 ![curb extension](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/curb_extension.png?raw=true)
 
-Curb extensions, also known as bulb-outs or neck-downs, extend the [sidewalk](#sidewalks) or curb line out into the parking lane, reducing the effective street width. They significantly improve pedestrian crossings by reducing the crossing distance, visually and physically narrowing the roadway, improving the ability of pedestrians and motorists to see each other and reducing the time that pedestrians are in the street.
+Curb extensions, also known as bulb-outs or neck-downs, extend the [sidewalk](#sidewalks) or curb line out into the parking lane, reducing the effective street width. They significantly improve pedestrian crossings by reducing the crossing distance, visually and physically narrowing the roadway, bringing pedestrians out from behind parked cars, improving the ability of pedestrians and motorists to see each other, and reducing the time that pedestrians are in the street.
 
 Curb extensions placed at an intersection essentially prevent motorists from parking in or too close to a [crosswalk](#crosswalks) or from blocking a [curb ramps](#curb-ramps) or crosswalk. Motor vehicles parked too close to corners present a threat to safety by blocking sightlines, obscuring visibility of pedestrians and other vehicles, and making turns particularly difficult for emergency vehicles and trucks. Motorists are encouraged to travel more slowly at intersections or [mid-block](#midblock-crossings) locations with curb extensions, as the restricted street width serves as a visual cue. Turning speeds at intersections can be reduced by curb extensions with tight [curb radii](#reducing-curb-radii). These extensions also provide additional space for curb ramps and for level sidewalks where existing space is limited.
 
@@ -118,9 +138,16 @@ Curb extensions placed at an intersection essentially prevent motorists from par
 
 Curb ramps provide access between the [sidewalk](#sidewalks) and roadway for people using wheelchairs, strollers, walkers, crutches, handcarts, bicycles, and also for seniors and other pedestrians with mobility impairments who have trouble stepping up and down high curbs. Curb ramps must be installed at all intersections and [mid-block](#midblock-crossings) locations where pedestrian crossings exist, as mandated by Federal legislation (1973 Rehabilitation Act and the ADA1990).
 
+## Road diets
+![road diet](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/road_diet.jpg?raw=true)
+
+A road diet, also called a lane reduction or road rechannelization, is a technique in transportation planning whereby one or more of the travel or parking lanes of a multi-lane road is repurposed to serve pedestrian and/or bicycle traffic.  For example, a two-way, four lane road might be reduced to one travel lane in each direction, with the freed-up space then used to provide new or widened sidewalks, boulevards (landscaping strips), or cycle lanes on one or both sides of the road.
+
+Road diets can be low cost if planned in conjunction with reconstruction or pavement overlay projects, since a road diet mostly consists of reallocating roadway space with restriping.
 
 ## References
 - Cornell Local Roads Program's document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs) outlines a variety of traffic calming techniques (starting on page 30).
+- Safe Routes to School Online Guide - [Tools to Reduce Crossing Distances for Pedestrians](http://guide.saferoutesinfo.org/engineering/tools_to_reduce_crossing_distances_for_pedestrians.cfm)
 
 ## Committee issues
 View [issues the committee is involved with related to traffic calming](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=is%3Aopen+label%3A%22traffic+calming%22) in the village
