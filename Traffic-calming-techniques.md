@@ -99,7 +99,7 @@ Pedestrians are sensitive to out-of-the-way travel, and reasonable accommodation
 
 At specific locations where intersections are spaced relatively far apart or substantial pedestrian generators are located between intersections, a midblock crossing may be the answer. However, midblock crossings are not generally expected so good traffic control is critical.
 
-##Crossing islands
+## Crossing islands
 ![crossing island](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/crossing_island_in_center.png?raw=true)
 
 Crossing islands, also known as center islands, refuge islands, pedestrian islands, or median slow points, are islands placed in the center of the street at intersections or [mid-block](#midblock-crossings) to help protect crossing pedestrians from motor vehicles. Center crossing islands allow pedestrians to deal with only one direction of traffic at a time. Pedestrians can stop partway across the street and wait for an adequate gap in traffic before crossing the second half of the street. Where mid-block or intersection [crosswalks](#crosswalks) are installed at uncontrolled locations (i.e., where no traffic signals or stop signs exist), crossing islands should be considered as a supplement to the crosswalk, especially in multi-lane roadways. Crosswalk signs at the crossing and signs in advance of the crossing should be installed.
