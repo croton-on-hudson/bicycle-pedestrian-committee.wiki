@@ -84,6 +84,11 @@ By definition a crosswalk is the natural extension of opposing [sidewalks](#side
 
 Marked crosswalks are desirable at some high pedestrian volume locations (often in conjunction with other measures) to guide pedestrians along a preferred walking path. In some cases, they can be raised and installed in conjunction with other enhancements that physically reinforce crosswalks and reduce vehicle speeds. It is also sometimes useful to supplement crosswalk markings with warning signs for motorists. 
 
+Additional guidance for crosswalks:
+* [A discussion of the best practices for crosswalk marking and signage](http://guide.saferoutesinfo.org/engineering/marked_crosswalks.cfm).
+* [The 2009 FHA Manual on Uniform Traffic Control Devices](https://mutcd.fhwa.dot.gov/pdfs/2009/mutcd2009edition.pdf).  Of special note are Section 2B.11, Section 2B.51, and the entirety of Part 7.
+* [Guide to reducing crossing distances](http://guide.saferoutesinfo.org/engineering/tools_to_reduce_crossing_distances_for_pedestrians.cfm).
+
 ## Speed tables
 ![speed table](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/speed_table.png?raw=true)
 
