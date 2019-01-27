@@ -6,6 +6,7 @@ This is a space for collaborative documentation of ideas, problems, and referenc
 - [[Bicycle helmets and safety]]
 - [[Traffic calming techniques]]
 - [[A history of bicycle and pedestrian accidents]]
+- [[Hazardous intersections]]
 
 ## Project board
 We also maintain a project board to track the status of the issues and ideas we discuss, and how they are progressing from idea to completion.
