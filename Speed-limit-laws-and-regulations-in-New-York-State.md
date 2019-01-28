@@ -14,8 +14,8 @@ Despite this apparent restriction against reduced village-wide speed limits, som
 ## Speed limits in Croton-on-Hudson
 The current village code states:
 - boats are restricted to [five nautical miles per hour](https://www.ecode360.com/9142543?highlight=speed#9142543)
-- only 4 streets have [reduced speed limits of 25 mph](https://www.ecode360.com/9144417): Croton Point Ave, Elliott Way, Half Moon Bay Dr, and Hudson River Dr
-- only 4 short streets have [reduced school zone speed limits of 15 mph](maps.google.co) on the roads directly to/from PVC middle school (Glen Pl and Larkin Pl) and CET elementary school (Hughes St and Gerstein St), but no such school zone near the high school or other streets where children commonly walk to school
+- only 5 streets have [reduced speed limits of 25 mph](https://www.ecode360.com/9144417): parts of Cleveland Dr, Croton Point Ave, Elliott Way, Half Moon Bay Dr, parts of Grand St, parts of Old Post Road North and South, and Hudson River Dr
+- only 4 very short streets have [reduced school zone speed limits of 15 mph](maps.google.co) on the roads directly to/from PVC middle school (Glen Pl and Larkin Pl) and CET elementary school (Hughes St and Gerstein St), but no such school zone near the high school or other streets where children commonly walk to school
 - speeds are limited to [10 mph within parking lots of recreational facilities](https://www.ecode360.com/9143264?highlight=speed) (parks, playgrounds, beaches, etc) 
 - Rt. 9 and the northernmost section of Rt. 9A have designated speed limits above the general village limit (55 and 40 mph respectively).
 
