@@ -1,6 +1,8 @@
 The project board shows all issues under consideration by the committee, as well as the current status of each issue.  This board follows a [Kanban](https://en.wikipedia.org/wiki/Kanban_board)-style project management methodology, which is popular in many fields today.
 
 ## Accessing the project board
+The project board is best viewed on a desktop or laptop computer.  It is not as easy to use on a phone.
+
 To view the project board, 
 - Click the "Projects" tab towards the top of the screen
 - Once on the Projects page, click the title of the project board
