@@ -1,4 +1,4 @@
-This document contains a list known hazardous intersections.
+This document contains a list of known hazardous intersections.
 
 ## Truesdale Avenue & Franklin Avenue
 Mayor Pugh recently received a request from a resident who asked about creating a no parking zone here.  The idea being to create more visibility and avoid potential accidents. 
