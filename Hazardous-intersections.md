@@ -1,5 +1,8 @@
 This document contains a list known hazardous intersections.
 
+## Truesdale Avenue & Franklin Avenue
+Mayor Pugh recently received a request from a resident who asked about creating a no parking zone here.  The idea being to create more visibility and avoid potential accidents. 
+
 ## The corner of Oneida and South Riverside in front of (closed) Umami
 There are a few parking spaces which should be eliminated. Drivers have a very hard time seeing cars traveling north on S. Riverside. The BPC has been looking at replacing those parking spaces and transforming those into a bike lane extension south for some time. This would be a win-win situation as if the bike lane were extended south to the end of the Umami property, cars exiting Oneida would have a longer unobstructed and safer sight distance when pulling out onto S. Riverside.
 
