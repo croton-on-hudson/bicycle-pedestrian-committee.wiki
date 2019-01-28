@@ -1,7 +1,7 @@
 The project board shows all issues under consideration by the committee, as well as the current status of each issue.  This board follows a [Kanban](https://en.wikipedia.org/wiki/Kanban_board)-style project management methodology, which is popular in many fields today.
 
 ## Accessing the project board
-The project board is best viewed on a desktop or laptop computer.  It is not as easy to use on a phone.
+The project board is best viewed on a desktop or laptop computer.  It is not as easy to use on a mobile phone.
 
 To view the project board, 
 - Click the "Projects" tab towards the top of the screen
@@ -10,12 +10,12 @@ To view the project board,
 ![How to access the project board](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/how_to_use_issues/1.view_board.png?raw=true)
 
 ## Managing the project board
-The board is oragnized as follows:
-- The board is structured as a set of columns, where each column representing a specific status, such as "In progress", "Completed", "Abandoned", etc.
-- Issues are represented as cards
-- Issue cards are placed into whichever column properly represents that issue's current status
+The board is organized as follows:
+- Each column of the board representing a specific status, such as "In progress", "Completed", "Abandoned", etc.
+- Each card represents a single issue.
+- Cards can be dragged into whichever column properly represents its current status
 - As issues are developed over time, they should be moved to whatever column best represents their status at the present time
-- Clicking on an issue card shows more details about that issue and allows any member to read and write notes about that issue
+- Clicking on a card shows more details about that issue and allows any member to read and write notes about that issue
 
 ![Understanding the project board](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/how_to_use_issues/2.understand_board.png?raw=true)
 
