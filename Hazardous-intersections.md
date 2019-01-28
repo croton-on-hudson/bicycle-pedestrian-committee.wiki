@@ -1,5 +1,8 @@
 This document contains a list of known hazardous intersections.
 
+## Terrace Place (north of municipal building) turning left onto Old Post North
+The problem isn't parked cars but a house right up against the road, and the curvature of the road, which makes this a blind turn. Matthew suggests making Terrace one-way southbound, since northbound drivers could easily take Brook all the way to Old Post, where there is a square intersection.
+
 ## Truesdale Avenue & Franklin Avenue
 Mayor Pugh recently received a request from a resident who asked about creating a no parking zone here.  The idea being to create more visibility and avoid potential accidents. 
 
