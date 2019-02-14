@@ -20,6 +20,7 @@ Another dangerous location that has been sited many times over many years. In fr
 
 ### Corner of Grand Street and North Riverside Avenue
 Even though there are no parking spaces, to the south west corner, there is a row of hedges which obscures visibility for those exiting Grand Street onto Riverside to the south, and also to the north.
+- Robert mentioned that 2 accidents have occurred here - this info came from Croton Police Department Officer Jon Roper
 - proposed solution: trim the hedges?
 
 ### Bungalow Drive at South Riverside by the Colonial Diner
