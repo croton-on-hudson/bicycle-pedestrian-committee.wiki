@@ -35,4 +35,4 @@ A few simple Markdown codes:
 - Bullet points: for any line that should have a bullet point in front of it, put a `- ` at the start of the line.  E.g. `- Headings: fto indicate a line ...`
 - Links: To link to another page, put the text you want to appear on the page in square brackets `[]`, followed by the link it should click through to in parentheses `()`.  E.g. `[Click to view the research wiki](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/wiki/)`
 
-To learn more, see GitHub's [Guide to Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+See GitHub's [Guide to Mastering Markdown](https://guides.github.com/features/mastering-markdown/) for more.
