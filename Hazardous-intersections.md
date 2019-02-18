@@ -3,12 +3,13 @@ This document contains a list of known or suspected hazardous intersections.  No
 ## Along Riverside Ave
 
 ### Brook Street and North Riverside
-There was a car-car accident there about 6(?) years ago that resulted in the fatality of a 75 year old man
-- proposed solution: do not allow parking on N Riverside Ave Ave right next to the intersection
+There was a car-car accident there about 6(?) years ago that resulted in the fatality of a 75 year old man (note: employee of Hudson View automotive questioned whether this had happened at Brook, noting a nonfatal collision between a can collecting pedestrian, but not a fatality that she knew of. Verify?) 
+
+- proposed solution: do not allow parking on N Riverside Ave right next to the intersection. Parking is already prohibited to south. Unclear to north.  Clarify signage at least.
 
 ### High Street and North Riverside
-Another awkward corner.
-- proposed solution: do not allow parking on N Riverside Ave Ave right next to the intersection
+Another awkward corner. A resident here noted no problems, however. 
+- proposed solution: ? Parking is already prohibited on Riverside to south and north. 
 
 ### Bank St. and North Riverside
 Same as above.
@@ -16,19 +17,19 @@ Same as above.
 
 ### Corner of Farrington and North Riverside Avenue
 Another dangerous location that has been sited many times over many years. In front of Ocean House is a very tricky exit with low visibility.
-- proposed solution: do not allow parking on N Riverside Ave Ave right next to the intersection
+- proposed solution: parking has been prohibited in front of seafood restaurant. Is this fixing problem? 
 
 ### Corner of Grand Street and North Riverside Avenue
 Even though there are no parking spaces, to the south west corner, there is a row of hedges which obscures visibility for those exiting Grand Street onto Riverside to the south, and also to the north.
-- Robert mentioned that 2 accidents have occurred here - this info came from Croton Police Department Officer Jon Roper
-- proposed solution: trim the hedges?
+- Robert mentioned that 2 accidents have occurred here - this info came from Croton Police Department Officer Jon Roper.
+- proposed solution: trim the hedges? Also, should speed limit on riverside be possibly lowered? 
 
 ### Bungalow Drive at South Riverside by the Colonial Diner
 Someone mentioned this to Robert.  Check it out...  Bungalow Dr. generally has long been reported generally as problem street.
 
 ### The corner of Oneida and South Riverside in front of (closed) Umami
 There are a few parking spaces which should be eliminated.  Drivers have a very hard time seeing cars traveling north on S. Riverside. The BPC has been looking at replacing those parking spaces and transforming those into a bike lane extension south for some time. This would be a win-win situation as if the bike lane were extended south to the end of the Umami property, cars exiting Oneida would have a longer unobstructed and safer sight distance when pulling out onto S. Riverside.
-- proposed solution: do not allow parking on S Riverside Ave Ave right next to the intersection
+- proposed solution: do not allow parking on S Riverside Ave Ave right next to the intersection. Note: new restaurant opening soo there. Talk to proprietor? 
 
 ### Benedict Blvd & South Riverside Ave
 This intersection is one of the busiest in Croton, being on the path to the station, yet pedestrians rarely feel safe here.  There are two general problems:
