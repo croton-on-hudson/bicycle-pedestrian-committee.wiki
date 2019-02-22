@@ -1,14 +1,14 @@
-This document contains a list of known or suspected hazardous intersections.  Not all data is confirmed.
+This document contains a list of known or suspected hazardous intersections.  Not all data is confirmed. Liza put in FOIL request for many of these Friday, February 22.
 
 ## Along Riverside Ave
 
-### Brook Street and North Riverside
-There was a car-car accident there about 6(?) years ago that resulted in the fatality of a 75 year old man (note: employee of Hudson View automotive questioned whether this had happened at Brook, noting a nonfatal collision between a can collecting pedestrian, but not a fatality that she knew of. Verify?) 
+### Brook Street and S./N. Riverside [this is the intersection where S. Riverside becomes N. Riverside, btw]
+There was a car-car accident there about 6(?) years ago that resulted in the fatality of a 75 year old man (note: employee of Hudson View automotive questioned whether this had happened at Brook, noting a nonfatal collision between a can collecting pedestrian, but not a fatality that she knew of. Trying to verify via FOIL) 
 
-- proposed solution: do not allow parking on N Riverside Ave right next to the intersection. Parking is already prohibited to south. Unclear to north.  Clarify signage at least.
+- proposed solution: do not allow parking on N Riverside Ave right next to the intersection. Note: Parking is already prohibited to south. Unclear to north.  Clarify signage at least.
 
 ### High Street and North Riverside
-Another awkward corner. A resident here noted no problems, however. 
+Another awkward corner. Note: A resident here noted no problems, however. 
 - proposed solution: ? Parking is already prohibited on Riverside to south and north. 
 
 ### Bank St. and North Riverside
@@ -17,7 +17,7 @@ Same as above.
 
 ### Corner of Farrington and North Riverside Avenue
 Another dangerous location that has been sited many times over many years. In front of Ocean House is a very tricky exit with low visibility.
-- proposed solution: parking has been prohibited in front of seafood restaurant. Is this fixing problem? 
+- proposed solution: parking has been prohibited in front of seafood restaurant. Village has been working w/ residents to address this, I believe. We should inquire of Brian Pugh what the status is.
 
 ### Corner of Grand Street and North Riverside Avenue
 Even though there are no parking spaces, to the south west corner, there is a row of hedges which obscures visibility for those exiting Grand Street onto Riverside to the south, and also to the north.
@@ -40,6 +40,8 @@ This intersection is one of the busiest in Croton, being on the path to the stat
 
 ## Along Old Post Road
 
+### Hunter Place. 
+
 ### Exiting the Vasallo Park Municipal Parking lot onto Old Post Road North
 If this isn't included in the Dummy Light traffic study area, then please include it as a location of poor visibility
 - proposed solution: do not allow parking on Old Post Road N Ave near the entrance to the Vasallo Park lot .. this will have to be considered along safety of the crosswalk there
@@ -49,7 +51,7 @@ Right by the Municipal Building and the Church. Bad visibility coming out of Van
 
 ### Terrace Place (north of municipal building) turning left onto Old Post North
 The problem isn't parked cars but a house right up against the road, and the curvature of the road, which makes this a blind turn. 
-- proposed solutino: make Terrace one-way southbound, since northbound drivers could easily take Brook all the way to Old Post, where there is a square intersection.
+- proposed solution: make Terrace one-way southbound, since northbound drivers could easily take Brook all the way to Old Post, where there is a square intersection.
 
 ## Along Grand St.
 
@@ -58,6 +60,8 @@ Have heard some visibility complaints exiting from Harrison.
 
 ### Church St and Grand St
 Same as above
+
+### NEW ITEM 2/22: Grand/Old Post Road N. Accident there November 2018, w/ student and snowplow truck. Very wide crossing area for pedestrians. Part of our Upper Village area we hope to study. Discuss? 
 
 ## Along Rt. 129
 
@@ -69,14 +73,19 @@ There are no parking spaces at that location, but it is a difficult street to ge
 Same as above. There is already a 'No-Left turn' sign at this location, but the steep grade just before the stop sign makes for poor visibility. 
 - proposed solution: look into signage improvements on Rt. 129
 
+--
+
 
 ## Elsewhere
 
 ### Truesdale Avenue & Franklin Avenue
 Mayor Pugh recently received a request from a resident who asked about creating a no parking zone here.  The idea being to create more visibility for drivers exiting Franklin onto Truesdale to avoid potential accidents.  
 - Amos lives near here and believes there is a related problem of drivers speeding down Truesdale from the Circle at Benedict Blvd.
-- proposed solution: do not allow parking on Truesdale Ave right next to the intersection; consider traffic calming for the section of Truesdale between the Circle and Cedar Lane.
+- proposed solution: do not allow parking on Truesdale Ave right next to the intersection (Amos: question for you: do cars really park near there? It does not seem inviting!) ; consider traffic calming for the section of Truesdale between the Circle and Cedar Lane.
 
+potential other intersections would be:
+--Olcott/Maple (drivers' left turn toward PVC can be dicey; no crosswalks though sometimes uses by people coming from neighborhood across the way; no sidewalk on North side of street after Olcott, but no crosswalk over to South sidewalk.)
+--Maple/Riverside nexus. Hard to cycle along Riverside straight, as cars veer right on red onto Maple past Diner. No crosswalks of any kind. Other matters, to be determined. 
 
 ## Committee issues
 View [issues the committee is involved with related to accidents](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=is%3Aopen+label%3Aaccidents) in the village
