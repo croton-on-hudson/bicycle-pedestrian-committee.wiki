@@ -3,7 +3,7 @@ This document contains a list of known or suspected hazardous intersections.  No
 ## Along Riverside Ave
 
 ### Brook Street and S./N. Riverside [this is the intersection where S. Riverside becomes N. Riverside, btw]
-There was a car-car accident there about 6(?) years ago that resulted in the fatality of a 75 year old man (note: employee of Hudson View automotive questioned this, noting a nonfatal collision between a can collecting pedestrian, but not a fatality that she knew of. Verify via FOIL.) 
+There was a car-car accident there about 6(?) years ago that resulted in the fatality of a 75 year old man (note: employee of Hudson View automotive questioned this, noting a nonfatal collision between a can-collecting pedestrian, but not a fatality that she knew of. Verify via FOIL.) 
 
 - proposed solution: do not allow parking on N Riverside Ave right next to the intersection. Note: Parking is already prohibited to south. Unclear to north: A sign reads "No Parking Tuesday 4-6 am," right next to a "No stopping, Bus" sign. First sign should read, simply, "No parking."
 
@@ -12,8 +12,8 @@ Same as above.
 
 
 ### Corner of Farrington and North Riverside Avenue
-Another dangerous location that has been sited many times over many years. In front of Ocean House is a very tricky exit with low visibility.
-- proposed solution: parking has been prohibited in front of seafood restaurant. Village has been working w/ residents to address this, I believe. We should inquire of Brian Pugh what the status is. Fix confusing (?) signage north of Farrington, where there is a fire hydrant, followed by a No Parking Tuesday 4-6 am, followed by a bus stop.
+Another dangerous location that has been sited many times over many years. In front of Ocean House is a very tricky exit with low visibility. 
+- proposed solution: parking has been prohibited in front of seafood restaurant. Village has been working w/ residents to address this, I believe. We should inquire of Brian Pugh what the status is. Suggest fixing confusing (?) signage north of Farrington, where there is a fire hydrant, followed by a No Parking Tuesday 4-6 am, followed by a bus stop.
 
 ### Corner of Grand Street and North Riverside Avenue
 Even though there are no parking spaces, to the south west corner, there is a row of hedges which obscures visibility for those exiting Grand Street onto Riverside to the south, and also to the north.
@@ -22,7 +22,7 @@ Even though there are no parking spaces, to the south west corner, there is a ro
 
 ### Bungalow Drive at South Riverside by the Colonial Diner
 Someone mentioned this to Robert.  Check it out...  Bungalow Dr. generally has long been reported generally as problem street. 
-### The corner of Oneida and South Riverside in front of (closed) Umami
+### The corner of Oneida and South Riverside in front of Umami
 Drivers have a very hard time seeing cars traveling north on S. Riverside. The BPC has been looking at replacing those parking spaces and transforming those into a bike lane extension south for some time. This would be a win-win situation as if the bike lane were extended south to the end of the Umami/Tabasco property, cars exiting Oneida would have a longer unobstructed and safer sight distance when pulling out onto S. Riverside.
 - proposed solution: do not allow parking on S Riverside Ave Ave right next to the intersection. Note: new restaurant opening soon there. Talk to proprietor? 
 
