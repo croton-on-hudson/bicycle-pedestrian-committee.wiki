@@ -9,7 +9,7 @@ There was a car-car accident there about 6(?) years ago that resulted in the fat
 
 ### Bank St. and North Riverside
 Same as above.
-- proposed solution: do not allow parking on N Riverside Ave Ave right next to the intersection. Currently not allowed.
+
 
 ### Corner of Farrington and North Riverside Avenue
 Another dangerous location that has been sited many times over many years. In front of Ocean House is a very tricky exit with low visibility.
@@ -21,8 +21,7 @@ Even though there are no parking spaces, to the south west corner, there is a ro
 - proposed solution: trim the hedges? Also, should speed limit on riverside be possibly lowered; currently 30, and drivers move quickly on this wide section. 
 
 ### Bungalow Drive at South Riverside by the Colonial Diner
-Someone mentioned this to Robert.  Check it out...  Bungalow Dr. generally has long been reported generally as problem street. In addition, add zebra-stripe crosswalk across Bungalow, along Riverside. 
-
+Someone mentioned this to Robert.  Check it out...  Bungalow Dr. generally has long been reported generally as problem street. 
 ### The corner of Oneida and South Riverside in front of (closed) Umami
 Drivers have a very hard time seeing cars traveling north on S. Riverside. The BPC has been looking at replacing those parking spaces and transforming those into a bike lane extension south for some time. This would be a win-win situation as if the bike lane were extended south to the end of the Umami/Tabasco property, cars exiting Oneida would have a longer unobstructed and safer sight distance when pulling out onto S. Riverside.
 - proposed solution: do not allow parking on S Riverside Ave Ave right next to the intersection. Note: new restaurant opening soon there. Talk to proprietor? 
@@ -43,19 +42,19 @@ If this isn't included in the Dummy Light traffic study area, then please includ
 - proposed solution: do not allow parking on Old Post Road N Ave near the entrance to the Vassallo Park lot .. this will have to be considered along w/ safety of the crosswalk there.
 
 ### Van Wyck and Old Post North
-Right by the Municipal Building and the Church. Bad visibility coming out of Van Wyck in both directions. PIE plan suggests adding crosswalk here, too. (Check curbcuts)
+Right by the Municipal Building and the Church. Poor visibility coming out of Van Wyck in both directions. 
 
 ### Terrace Place (north of municipal building) turning left onto Old Post North
 The problem isn't parked cars but a house right up against the road, and the curvature of the road, which makes this a blind turn. 
-- proposed solution: make Terrace one-way southbound, since northbound drivers could easily take Brook all the way to Old Post, where there is a square intersection.
+- proposed solution: consider making Terrace one-way southbound, since northbound drivers could easily take Brook all the way to Old Post, where there is a square intersection.
 
 ## Along Grand St.
 
 ### Harrison St. and Grand St. 
-Have heard some visibility complaints exiting from Harrison.
+Have heard some visibility complaints exiting from Harrison. On either side of intersection, there is a one-car parking ban. (Busy parking area.) Solution: not sure.
 
 ### Church St and Grand St
-Same as above. PIE has this line: Grand Street and Church Street. [MEDIUM PRIORITY, LOW COST] Paint crosswalks across Church on east and west sides of Grand. (Check for curbcuts.)
+Same as above. 
 
 ## Along Rt. 129
 
