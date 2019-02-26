@@ -13,7 +13,7 @@ Same as above.
 
 ### Corner of Farrington and North Riverside Avenue
 Another dangerous location that has been sited many times over many years. In front of Ocean House is a very tricky exit with low visibility.
-- proposed solution: parking has been prohibited in front of seafood restaurant. Village has been working w/ residents to address this, I believe. We should inquire of Brian Pugh what the status is.
+- proposed solution: parking has been prohibited in front of seafood restaurant. Village has been working w/ residents to address this, I believe. We should inquire of Brian Pugh what the status is. Fix confusing (?) signage north of Farrington, where there is a fire hydrant, followed by a No Parking Tuesday 4-6 am, followed by a bus stop.
 
 ### Corner of Grand Street and North Riverside Avenue
 Even though there are no parking spaces, to the south west corner, there is a row of hedges which obscures visibility for those exiting Grand Street onto Riverside to the south, and also to the north.
