@@ -3,7 +3,7 @@ This is a space for collaborative documentation of ideas, problems, and referenc
 
 ## Five year plan
 The Bicycle & Pedestrian Committee has proposed that the village pursue a 5 year plan, named the P.I.E. plan for "Protect, Improve, and Expand" that outlines our priorities. 
-- Read [the complete plan](P.I.E.-five-year-plan.md).
+- Read the [[P.I.E. five year plan]] 
 
 ## Research
 - [[Speed limit laws and regulations in New York State]]
