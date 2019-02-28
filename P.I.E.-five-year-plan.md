@@ -22,7 +22,7 @@ We believe the 2018–2022 P.I.E. Plan will help achieve those goals.
 
 A large part of what makes Croton-on-Hudson a livable community are thenumerous assets available that make walking and biking enjoyable andsafe: sidewalks, bike paths, pedestrian signals, and bike racks. Inaddition, the “Slow Down Croton” campaign signals the priority thevillage places on safety and civility. However, there are numerous areasin the village that are indifferent, and even unsafe, for bicyclists andpedestrians. Several neighboring towns, including Yorktown,Hastings-on-Hudson, and Tarrytown, are adding amenities to better servepeople who use self-powered transportation. We should recognize that ourresidents’ expectations are also rising, and if we wish to make ourvillage a destination for cyclists and walkers, whether for day trips orto live here full-time, we must offer similar accommodations.
 
-In 2009, the village’s Board of Trustees voted to adopt theCroton-on-Hudson Bike-Pedestrian Master Plan, a study by the CrotonBike-Pedestrian Committee that identified several projects that wouldmake the village a safer and more attractive place for bicyclists andpedestrians. Unfortunately, very little of that plan has beenimplemented. In this report, the committee reviewed the earlier plan,determined which proposals were still needed, and added a few otherneeds that have arisen since that time. In addition, we have drawn onother submissions the committee has made to the trustees over the years,such as a 2010 Safe Routes to School guide (referred in the followinglist as “SRTS”), and a 2014 list of priorities (referred as “2014”).**More importantly, we have laid out a five-year plan to make sure theboard accomplishes what the village has long tried to accomplish. **
+In 2009, the village’s Board of Trustees voted to adopt the Croton-on-Hudson Bike-Pedestrian Master Plan, a study by the CrotonBike-Pedestrian Committee that identified several projects that wouldmake the village a safer and more attractive place for bicyclists andpedestrians. Unfortunately, very little of that plan has beenimplemented. In this report, the committee reviewed the earlier plan,determined which proposals were still needed, and added a few otherneeds that have arisen since that time. In addition, we have drawn onother submissions the committee has made to the trustees over the years,such as a 2010 Safe Routes to School guide (referred in the followinglist as “SRTS”), and a 2014 list of priorities (referred as “2014”).**More importantly, we have laid out a five-year plan to make sure theboard accomplishes what the village has long tried to accomplish. **
 
 The Bike-Pedestrian Committee calls this the P.I.E. Plan, because itseeks to 1) **Protect** investments made by previous generations ofvillage residents by making repairs and conducting maintenance; 2)**Improve** the bike-ped infrastructure through selective additions, and3) **Expand** the bike-ped infrastructure through careful investmentsthat will yield significant returns.
 
@@ -31,7 +31,6 @@ We have assigned the year in which we believe each project may beaccomplished an
 ## RECOMMENDED SCHEDULE
 
 ### YEAR ONE: 2018
-
 #### CALM TRAFFIC IN UPPER VILLAGE 
 (Solicit resident input; analyze space, perhaps with professional planning aid?); possibilities include: consider reducing speed limit on Grand and Old Post Roads to 20 or 25 mph; add pedestrian signals around dummy light, crosswalks, bulb-outs)
 
@@ -39,7 +38,6 @@ We have assigned the year in which we believe each project may beaccomplished an
 (repaint bike lanes on South Riverside, repave portion of Half Moon Bay path for which Village is responsible)
 
 ### YEAR TWO: 2019
-
 #### IMPLEMENT CROTON POINT AVENUE PROJECT
 (improve interchange with 9/9A; analyze connection of CPA with South Riverside Avenue for walkability and bikeability)
 
@@ -47,14 +45,12 @@ We have assigned the year in which we believe each project may beaccomplished an
 (Paint crosswalks in Harmon’s grid)
 
 ### YEAR THREE: 2020
-
 #### SAFE ROUTES TO SCHOOLS AND LIBRARY
 (Work with Croton-Harmon school district to develop “safe routes” for walking/biking and make plan for future improvements along those routes; Cleveland Avenue and Gottwald Circle improvements)
 
 #### IMPROVE SIGNAGE, MARKINGS, ROAD SURFACES THROUGHOUT VILLAGE
 
 ### YEAR FOUR: 2021
-
 #### MAKE SHOPPING WALKABLE
 (crosswalks, sidewalks, near Croton Commons,
 Van Wyck and ShopRite shopping centers)
@@ -63,10 +59,11 @@ Van Wyck and ShopRite shopping centers)
 (better circulation in MNR parking lot)
 
 ### YEAR FIVE: 2022
+#### IMPROVE BIKE ACCESS TO RECREATION AREAS 
+(Signage, maps)
 
-**IMPROVE BIKE ACCESS TO RECREATION AREAS** (Signage, maps)
+#### RECONFIGURE GOTTWALDCIRCLE at end of Benedict Boulevard
 
-**<span style="font-variant:small-caps;">RECONFIGURE GOTTWALDCIRCL</span>E at end of Benedict Boulevard**
 
 ## PROJECTS
 
@@ -216,11 +213,11 @@ Many of thevillage’s schools (public and nursery), churches, and its public li
         1. 29 Old Post Road South: Manhole cover drop is too deep (2014)
 
  ### RECONFIGURE GOTTWALD CIRCLE. [2022, RESIDENTS]
-A very wide street  combined with a traffic circle make this location difficult  for bikes and pedestrians to navigate, thought it is at a  key intersection with a pre-school, church and voting  location. Any changes should be made in consultation with  the church and neighbors, and might warrant hiring a  consultant. One possibility would be to create a small  parklet or plaza in the center of Cleveland to serve as a  “place of refuge” where pedestrians could stop while  crossing the street.
+A very wide street combined with a traffic circle make this location difficult for bikes and pedestrians to navigate, though it is at a key intersection with a pre-school, church and voting location. Any changes should be made in consultation with the church and neighbors, and might warrant hiring a consultant. One possibility would be to create a small parklet or plaza in the center of Cleveland to serve as a “place of refuge” where pedestrians could stop while crossing the street.
 
 ### IMPROVE SIGNAGE, MARKINGS, ROAD GRADINGS, VISIBILITY THROUGHOUT VILLAGE [2020, HIGH PRIORITY, LOW COST]**
 
-1. Add pedestrian crossing signs to warn motorists of   oncoming crosswalk when no stop sign is present:
+1. Add pedestrian crossing signs to warn motorists of oncoming crosswalk when no stop sign is present:
 
     1. Northbound lane of Riverside Drive at Brook Street and again at Bank
  Street;
