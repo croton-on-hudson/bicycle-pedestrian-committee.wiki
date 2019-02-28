@@ -20,6 +20,8 @@ This document describes design ideas for physical and visual cues on streets tha
 
 Many of the notes below have been taken from Cornell Local Roads Program's great document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs).
 
+Here is some background on research regarding efficacy of pedestrian crosswalks at certain types of intersections: https://www.fhwa.dot.gov/publications/research/safety/pedbike/03042/part3.cfm
+
 ## Road shoulders
 ![paved shoulder with buffered rumble strips](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/paved_shoulder_buffered_rumble_strips.png?raw=true)
 
