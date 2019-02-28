@@ -10,23 +10,23 @@ March 8, 2018
 
 ## MISSION
 
-We believe that the more we do for walking and biking, the more thatpeople will walk and bike; that the more people walk and bike, the morethey interact with other people; that the more people interact, thericher our civic life will be.
+We believe that the more we do for walking and biking, the more that people will walk and bike; that the more people walk and bike, the morethey interact with other people; that the more people interact, the richer our civic life will be.
 
-We also believe the more people walk and bike, the less they will drive;the less people drive, the more they will shop locally; the more peopleshop locally, the stronger our local businesses will be.
+We also believe the more people walk and bike, the less they will drive; the less people drive, the more they will shop locally; the more peopleshop locally, the stronger our local businesses will be.
 
-Finally, we believe that the more people walk and bike, the healthierthey will be, and the less they drive, the healthier our planet will be.
+Finally, we believe that the more people walk and bike, the healthier they will be, and the less they drive, the healthier our planet will be.
 
 We believe the 2018–2022 P.I.E. Plan will help achieve those goals.
 
 ## BACKGROUND
 
-A large part of what makes Croton-on-Hudson a livable community are thenumerous assets available that make walking and biking enjoyable andsafe: sidewalks, bike paths, pedestrian signals, and bike racks. Inaddition, the “Slow Down Croton” campaign signals the priority thevillage places on safety and civility. However, there are numerous areasin the village that are indifferent, and even unsafe, for bicyclists andpedestrians. Several neighboring towns, including Yorktown,Hastings-on-Hudson, and Tarrytown, are adding amenities to better servepeople who use self-powered transportation. We should recognize that ourresidents’ expectations are also rising, and if we wish to make ourvillage a destination for cyclists and walkers, whether for day trips orto live here full-time, we must offer similar accommodations.
+A large part of what makes Croton-on-Hudson a livable community are the numerous assets available that make walking and biking enjoyable andsafe: sidewalks, bike paths, pedestrian signals, and bike racks. In addition, the “Slow Down Croton” campaign signals the priority thevillage places on safety and civility. However, there are numerous areasin the village that are indifferent, and even unsafe, for bicyclists andpedestrians. Several neighboring towns, including Yorktown,Hastings-on-Hudson, and Tarrytown, are adding amenities to better servepeople who use self-powered transportation. We should recognize that our residents’ expectations are also rising, and if we wish to make our village a destination for cyclists and walkers, whether for day trips orto live here full-time, we must offer similar accommodations.
 
-In 2009, the village’s Board of Trustees voted to adopt the Croton-on-Hudson Bike-Pedestrian Master Plan, a study by the CrotonBike-Pedestrian Committee that identified several projects that wouldmake the village a safer and more attractive place for bicyclists andpedestrians. Unfortunately, very little of that plan has beenimplemented. In this report, the committee reviewed the earlier plan,determined which proposals were still needed, and added a few otherneeds that have arisen since that time. In addition, we have drawn onother submissions the committee has made to the trustees over the years,such as a 2010 Safe Routes to School guide (referred in the followinglist as “SRTS”), and a 2014 list of priorities (referred as “2014”).**More importantly, we have laid out a five-year plan to make sure theboard accomplishes what the village has long tried to accomplish. **
+In 2009, the village’s Board of Trustees voted to adopt the Croton-on-Hudson Bike-Pedestrian Master Plan, a study by the Croton Bike-Pedestrian Committee that identified several projects that wouldmake the village a safer and more attractive place for bicyclists and pedestrians. Unfortunately, very little of that plan has been implemented. In this report, the committee reviewed the earlier plan, determined which proposals were still needed, and added a few other needs that have arisen since that time. In addition, we have drawn on other submissions the committee has made to the trustees over the years, such as a 2010 Safe Routes to School guide (referred in the followinglist as “SRTS”), and a 2014 list of priorities (referred as “2014”). **More importantly, we have laid out a five-year plan to make sure the board accomplishes what the village has long tried to accomplish. **
 
-The Bike-Pedestrian Committee calls this the P.I.E. Plan, because itseeks to 1) **Protect** investments made by previous generations ofvillage residents by making repairs and conducting maintenance; 2)**Improve** the bike-ped infrastructure through selective additions, and3) **Expand** the bike-ped infrastructure through careful investmentsthat will yield significant returns.
+The Bike-Pedestrian Committee calls this the P.I.E. Plan, because it seeks to 1) **Protect** investments made by previous generations of village residents by making repairs and conducting maintenance; 2)**Improve** the bike-ped infrastructure through selective additions, and 3) **Expand** the bike-ped infrastructure through careful investments that will yield significant returns.
 
-We have assigned the year in which we believe each project may beaccomplished and whether its target constituency is **residents**,**students**, **bike commuters,** or **visitors**. For each task withthe projects, we indicate whether it is a **high**, **medium,** or**low** **priority**; and whether it is expected to be of **high**,**moderate,** or **low** **cost**.
+We have assigned the year in which we believe each project may be accomplished and whether its target constituency is **residents**, **students**, **bike commuters,** or **visitors**. For each task with the projects, we indicate whether it is a **high**, **medium,** or**low** **priority**; and whether it is expected to be of **high**,**moderate,** or **low** **cost**.
 
 ## RECOMMENDED SCHEDULE
 
@@ -52,8 +52,7 @@ We have assigned the year in which we believe each project may beaccomplished an
 
 ### YEAR FOUR: 2021
 #### MAKE SHOPPING WALKABLE
-(crosswalks, sidewalks, near Croton Commons,
-Van Wyck and ShopRite shopping centers)
+(crosswalks, sidewalks, near Croton Commons, Van Wyck and ShopRite shopping centers)
 
 #### CONNECT METRO-NORTH STATION WITH BICYCLE GRID
 (better circulation in MNR parking lot)
