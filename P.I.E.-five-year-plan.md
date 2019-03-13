@@ -61,7 +61,7 @@ We have assigned the year in which we believe each project may be accomplished a
 #### IMPROVE BIKE ACCESS TO RECREATION AREAS 
 (Signage, maps)
 
-#### RECONFIGURE GOTTWALDCIRCLE at end of Benedict Boulevard
+#### RECONFIGURE GOTTWALD CIRCLE at end of Benedict Boulevard
 
 
 ## PROJECTS
