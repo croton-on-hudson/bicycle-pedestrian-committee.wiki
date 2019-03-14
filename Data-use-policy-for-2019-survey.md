@@ -29,8 +29,8 @@ Our committee members will be able to view your full responses to this survey, i
 
 Besides our committee members, we will share aggregated data of survey responses with the Croton-on-Hudson village government as well as other interested residents of the community and the public at large.  This aggregated data will include statistics involving responses, as well as select quotes from free text responses by individual respondents that we believe are representative of the population at large.  However, we will not include personally-identifying information in those aggregated statistics and freeform text respones we share outside of our committee, and we will avoid including information that we believe may be indirectly used to identify an individual.
 
-## How can I access my survey responses
-Google Forms, with which this survey is created and hosted, will automatically email all respondents a transcript of their responses.
+## How can I access and edit my survey responses
+Google Forms, with which this survey is created and hosted, will automatically email all respondents a transcript of their responses, along with a link that can be clicked to edit those responses.
 
 ## How can I have my survey responses deleted?
 Any respondents wishing to have their responses removed and deleted from our data set should contact us.  See below for our contact information.
