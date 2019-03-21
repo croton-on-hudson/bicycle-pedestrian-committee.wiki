@@ -6,17 +6,17 @@ We believe it is crucial for users to understand what data is being collected ab
 ## This is not a “Privacy Policy”
 Many websites link to their "privacy policies" from their homepages, but what they actually tell you is how they plan to use your data. We believe that it is important to be transparent that this policy is a promise about how we will use the data you leave when you complete this survey, but neither this promise nor the promise of any other site gives you full privacy.
 
-The Data Use Policy is a compulsory legal disclosure of how a website operator collects, retains and shares personally-identifying information. In other words, it’s often a list of ways your personal data is not private and under their control. There are legitimate reasons that people and organisations running websites or online surveys need to keep the data you enter and data about your visits. We limit the data that we keep to only what we need for maintaining and analyzing the survey.
+The Data Use Policy is a compulsory legal disclosure of how a website operator collects, retains and shares personally-identifying information. In other words, it’s often a list of ways your personal data is not private and under their control. There are legitimate reasons that people and organizations running websites or online surveys need to keep the data you enter and data about your visits. We limit the data that we keep to only what we need for maintaining and analyzing the survey.
 
 ## Who are we?
-The Great 2019 Croton-on-Hudson Transportation Survey is written and operated by The Bicycle Pedestrian Committee, a group of volunteer residents of Croton-on-Hudson.  We work with with the village government regarding issues of importance to the bicycle & pedestrian community in an unofficial capacity.  In transparency, our membership changes over time, with a core group who have met on a regular basic, as well as others who periodically join or leave the group.
+The Great 2019 Croton-on-Hudson Transportation Survey is written and operated by The Bicycle Pedestrian Committee, a group of volunteer residents of Croton-on-Hudson.  We work with with the village government regarding issues of importance to the bicycle & pedestrian community.  In transparency, our membership changes over time, with a core group who meet on a regular basis, as well as others who periodically join or leave the group.
 
 ## What do we do with your data?
 We ask residents to complete this survey and we collect this data in order to understand specific issues of importance to pedestrians, bicyclists, and users of any other non-motorized transportation in the village of Croton-on-Hudson.  This helps us to track trends, to understand what is working well in village transportation, to identify areas of interest for further discussion, as well as to determine what problems exist each mode of transportation within our village.
 
 We will not rent or sell any personally-identifying information to anyone. We do not disclose personally-identifying information other than as described below. Where possible, we aim to provide you with a fully functioning survey — even if you do not supply personally-identifying information we request as part of the survey.
 
-We take all measures reasonably necessary to protect against the unauthorised access, use, alteration, or destruction of personally-identifying information.
+We take all measures reasonably necessary to protect against the unauthorized access, use, alteration, or destruction of personally-identifying information.
 
 ## What data do we collect when you visit and complete The Great 2019 Croton-on-Hudson Transportation Survey?
 
@@ -36,7 +36,7 @@ Google Forms, with which this survey is created and hosted, will automatically e
 Any respondents wishing to have their responses removed and deleted from our data set should contact us.  See below for our contact information.
 
 ## Data Use Policy Changes
-Although most changes are likely to be minor, we may change The Great Croton-on-Hudson Transportation Survey's Data Use Policy from time to time, in responce to legal and technical changes and at our discretion. We encourage visitors to frequently check this page for any changes to this Data Use Policy. Your continued use of this site after any change in this Data Use Policy constitutes your acceptance of these change.
+Although most changes are likely to be minor, we may change The Great Croton-on-Hudson Transportation Survey's Data Use Policy from time to time, in response to legal and technical changes and at our discretion. We encourage visitors to frequently check this page for any changes to this Data Use Policy. Your continued use of this site after any change in this Data Use Policy constitutes your acceptance of these change.
 
 ## Contacting us
 The Bicycle Pedestrian Committee invites all residents to contact us with questions, concerns, or feedback.
