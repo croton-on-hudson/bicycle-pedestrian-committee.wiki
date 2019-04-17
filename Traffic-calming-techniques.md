@@ -154,5 +154,5 @@ The [Federal Highway Administration](https://safety.fhwa.dot.gov/road_diets/reso
 - Safe Routes to School Online Guide - [Tools to Reduce Crossing Distances for Pedestrians](http://guide.saferoutesinfo.org/engineering/tools_to_reduce_crossing_distances_for_pedestrians.cfm)
 
 ## Committee issues
-View [issues the committee is involved with related to traffic calming](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=is%3Aopen+label%3A%22traffic+calming%22) in the village
+View [issues the committee is involved with related to traffic calming](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=label%3A%22traffic+calming%22) in the village
 

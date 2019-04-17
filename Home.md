@@ -14,7 +14,7 @@ The Bicycle & Pedestrian Committee has proposed that the village pursue a 5 year
 
 ## Project board
 We also maintain a project board to track the status of the issues and ideas we discuss, and how they are progressing from idea to completion.
-- View [the project board](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=is%3Aopen)
+- View [the project board](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1)
 - [[How to contribute to the project board]]
 
 ## The Bicycle & Pedestrian committee

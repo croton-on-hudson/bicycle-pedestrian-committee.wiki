@@ -81,5 +81,5 @@ potential other intersections would be:
 --Maple/Riverside nexus. Hard to cycle along Riverside straight, as cars veer right on red onto Maple past Diner. No crosswalks of any kind. Other matters, to be determined. 
 
 ## Committee issues
-View [issues the committee is involved with related to accidents](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=is%3Aopen+label%3Aaccidents) in the village
+View [issues the committee is involved with related to accidents](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=label%3Aaccidents) in the village
 

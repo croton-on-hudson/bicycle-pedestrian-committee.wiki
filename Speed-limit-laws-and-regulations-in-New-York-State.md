@@ -50,5 +50,5 @@ The current village code states:
 - NYC [lowered its speed limit to 25](https://www.roadandtrack.com/car-culture/a14500765/new-york-city-vision-zero/) in 2014 as part of the international [Vision Zero](https://en.wikipedia.org/wiki/Vision_Zero) initiative, whose underlying principle is that "it can never be ethically acceptable that people are killed or seriously injured when moving within the road transport system".
 
 ## Committee issues
-View [issues the committee is involved with related to speed limit law](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=is%3Aopen+label%3Aspeeding) in the village
+View [issues the committee is involved with related to speed limit law](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=ilabel%3Aspeeding) in the village
 
