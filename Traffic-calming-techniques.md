@@ -106,10 +106,17 @@ Marked crosswalks generally should be designed to minimize crossing distances an
 
 In many cases, crosswalk enhancements including raised median islands, traffic and pedestrian signals and/or street lighting may also be needed. More substantial improvements are typically needed on high-volume multilane roads.
 
+![three-dimensional crosswalk effect](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/crosswalk_three_dimensional_effect.png?raw=true)
+
+Three-dimensional painting effects can draw additional attention to crosswalks.  The design appears to have originated in Iceland.  The design may not meet the FHWA standards in the MUTCD (Manual on Uniform Traffic Control Devices), so it may not be appropriate for State roads (eg Rt 129).  
+- Watch [video on YouTube](https://www.youtube.com/watch?v=R1SQcXhqefs)
+- Read [a relevant study report from Florida](https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/content/legislative/documents/schoolcrossings.pdf?sfvrsn=34d89078_0)
+
 Additional guidance for crosswalks:
 * [A discussion of the best practices for crosswalk marking and signage](http://guide.saferoutesinfo.org/engineering/marked_crosswalks.cfm).
 * [The 2009 FHA Manual on Uniform Traffic Control Devices](https://mutcd.fhwa.dot.gov/pdfs/2009/mutcd2009edition.pdf).  Of special note are Section 2B.11, Section 2B.51, and the entirety of Part 7.
 * [Guide to reducing crossing distances](http://guide.saferoutesinfo.org/engineering/tools_to_reduce_crossing_distances_for_pedestrians.cfm).
+
 
 ## Speed tables
 ![speed table](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/speed_table.png?raw=true)
