@@ -159,6 +159,7 @@ The [Federal Highway Administration](https://safety.fhwa.dot.gov/road_diets/reso
 ## References
 - Cornell Local Roads Program's document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs) outlines a variety of traffic calming techniques (starting on page 30).
 - Safe Routes to School Online Guide - [Tools to Reduce Crossing Distances for Pedestrians](http://guide.saferoutesinfo.org/engineering/tools_to_reduce_crossing_distances_for_pedestrians.cfm)
+-[New Haven Complete Streets document, see pages 48-56](https://www.smartgrowthamerica.org/app/legacy/documents/cs/policy/cs-ct-newhaven-manual.pdf)
 
 ## Committee issues
 View [issues the committee is involved with related to traffic calming](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=label%3A%22traffic+calming%22) in the village
