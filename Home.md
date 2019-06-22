@@ -1,12 +1,11 @@
+Welcome to the Village of Croton-on-Hudson's Bicycle & Pedestrian Committee **research wiki**.  
+This is a workspace for collaborative documentation of ideas, problems, and references for how to improve bipedal life in the village.
+- Want to contribute to this wiki?  [[Find out how|How to contribute to the research wiki]]!
+
 ## Disclaimer
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any material published herein represents work-in-progress and may not be up-to-date or accurate.`
 
 Any opinions expressed here represent the individual opinions of specific committee members, not the committee as a whole nor the Village of Croton-on-Hudson.
-
-## Introduction
-Welcome to the Village of Croton-on-Hudson's Bicycle & Pedestrian Committee **research wiki**.  
-This is a workspace for collaborative documentation of ideas, problems, and references for how to improve bipedal life in the village.
-- Want to contribute to this wiki?  [[Find out how|How to contribute to the research wiki]]!
 
 ## Five year plan
 The Bicycle & Pedestrian Committee has proposed that the village pursue a 5 year plan, named the P.I.E. plan for "Protect, Improve, and Expand" that outlines our priorities. 

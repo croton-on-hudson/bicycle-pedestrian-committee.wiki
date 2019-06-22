@@ -1,7 +1,8 @@
-## Disclaimer
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any material published herein represents work-in-progress and may not be up-to-date or accurate.`
+This document describes design ideas for physical and visual cues on streets that encourage people to drive more slowly or simply divert around a particular area. The design of the roadway results in the desired effect (increased safety) without relying on compliance with traffic control devices such as signals or signs and without enforcement.
 
-Any opinions expressed here represent the individual opinions of specific committee members, not the committee as a whole nor the Village of Croton-on-Hudson.
+Many of the notes below have been taken from Cornell Local Roads Program's great document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs).
+
+Here is some background on research regarding efficacy of pedestrian crosswalks at certain types of intersections: https://www.fhwa.dot.gov/publications/research/safety/pedbike/03042/part3.cfm
 
 ## Table of Contents
 * [Road shoulders](#road-shoulders) 
@@ -21,11 +22,12 @@ Any opinions expressed here represent the individual opinions of specific commit
 * [Curb ramps](#curb-ramps)
 * [Road diets](#road-diets)
 
-This document describes design ideas for physical and visual cues on streets that encourage people to drive more slowly or simply divert around a particular area. The design of the roadway results in the desired effect (increased safety) without relying on compliance with traffic control devices such as signals or signs and without enforcement.
+## Disclaimer
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any material published herein represents work-in-progress and may not be up-to-date or accurate.`
 
-Many of the notes below have been taken from Cornell Local Roads Program's great document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs).
+Any opinions expressed here represent the individual opinions of specific committee members, not the committee as a whole nor the Village of Croton-on-Hudson.
 
-Here is some background on research regarding efficacy of pedestrian crosswalks at certain types of intersections: https://www.fhwa.dot.gov/publications/research/safety/pedbike/03042/part3.cfm
+## Introduction
 
 ## Road shoulders
 ![paved shoulder with buffered rumble strips](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/paved_shoulder_buffered_rumble_strips.png?raw=true)
