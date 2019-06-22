@@ -1,3 +1,5 @@
+This document contains a collection of information about laws and regulations affecting speed limits in municipalities like ours to help inform committee discussion.
+
 It seems relatively clear that New York State law (i.e. [Vehicle & Traffic Law, Article 39, Section 1643](https://newyork.public.law/laws/n.y._vehicle_and_traffic_law_section_1643) ) generally prohibits villages from setting village-wide speed limits below 30 mph, but allows reduced limits to 25 mph on individual streets (so-called "linear" streets).  However, many nearby villages have nevertheless been able to reduce their speed limits to 25 mph throughout.
 
 ## Disclaimer

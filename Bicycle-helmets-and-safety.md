@@ -1,4 +1,4 @@
-This document contains a compilation of notes about bicycle helmets and safety to help inform village policy.
+This document contains a compilation of notes about bicycle helmets and safety to help inform committee discussion.
 
 ## Disclaimer
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any material published herein represents work-in-progress and may not be up-to-date or accurate.`

@@ -1,8 +1,11 @@
-This document describes design ideas for physical and visual cues on streets that encourage people to drive more slowly or simply divert around a particular area. The design of the roadway results in the desired effect (increased safety) without relying on compliance with traffic control devices such as signals or signs and without enforcement.
+This document contains a collection of well-known design ideas for physical and visual cues on streets that encourage people to drive more slowly or simply divert around a particular area.
 
-Many of the notes below have been taken from Cornell Local Roads Program's great document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs).
+Passive traffic calming techniques such as those below may result in increased road safety without relying on traffic control devices such as signals or signs and without police enforcement.
 
-Here is some background on research regarding efficacy of pedestrian crosswalks at certain types of intersections: https://www.fhwa.dot.gov/publications/research/safety/pedbike/03042/part3.cfm
+## Disclaimer
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any material published herein represents work-in-progress and may not be up-to-date or accurate.`
+
+Any opinions expressed here represent the individual opinions of specific committee members, not the committee as a whole nor the Village of Croton-on-Hudson.
 
 ## Table of Contents
 * [Road shoulders](#road-shoulders) 
@@ -21,13 +24,6 @@ Here is some background on research regarding efficacy of pedestrian crosswalks 
 * [Curb extensions](##curb-extensions-aka-bulb-outs-or-neck-downs)
 * [Curb ramps](#curb-ramps)
 * [Road diets](#road-diets)
-
-## Disclaimer
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any material published herein represents work-in-progress and may not be up-to-date or accurate.`
-
-Any opinions expressed here represent the individual opinions of specific committee members, not the committee as a whole nor the Village of Croton-on-Hudson.
-
-## Introduction
 
 ## Road shoulders
 ![paved shoulder with buffered rumble strips](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/paved_shoulder_buffered_rumble_strips.png?raw=true)
@@ -167,6 +163,7 @@ The [Federal Highway Administration](https://safety.fhwa.dot.gov/road_diets/reso
 - Cornell Local Roads Program's document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs) outlines a variety of traffic calming techniques (starting on page 30).
 - Safe Routes to School Online Guide - [Tools to Reduce Crossing Distances for Pedestrians](http://guide.saferoutesinfo.org/engineering/tools_to_reduce_crossing_distances_for_pedestrians.cfm)
 -[New Haven Complete Streets document, see pages 48-56](https://www.smartgrowthamerica.org/app/legacy/documents/cs/policy/cs-ct-newhaven-manual.pdf)
+- US Department of Transportation - [A Review of Pedestrian Safety Research in the United States and Abroad](https://www.fhwa.dot.gov/publications/research/safety/pedbike/03042/part3.cfm)
 
 ## Committee issues
 View [issues the committee is involved with related to traffic calming](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=label%3A%22traffic+calming%22) in the village
