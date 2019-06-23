@@ -2,10 +2,10 @@ This document contains a collection of well-known design ideas for physical and 
 
 Passive traffic calming techniques such as those below may result in increased road safety without relying on traffic control devices such as signals or signs and without police enforcement.
 
-## Disclaimer
+## Disclaimers
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any material published herein represents work-in-progress and may not be up-to-date or accurate.`
 
-Any opinions expressed here represent the individual opinions of specific committee members, not the committee as a whole nor the Village of Croton-on-Hudson.
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any opinions expressed here represent the individual opinions of specific committee members, not the committee as a whole nor the Village of Croton-on-Hudson.`
 
 ## Table of Contents
 * [Road shoulders](#road-shoulders) 

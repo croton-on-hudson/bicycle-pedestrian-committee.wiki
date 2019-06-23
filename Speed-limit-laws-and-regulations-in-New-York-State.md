@@ -2,10 +2,10 @@ This document contains a collection of information about laws and regulations af
 
 It seems relatively clear that New York State law (i.e. [Vehicle & Traffic Law, Article 39, Section 1643](https://newyork.public.law/laws/n.y._vehicle_and_traffic_law_section_1643) ) generally prohibits villages from setting village-wide speed limits below 30 mph, but allows reduced limits to 25 mph on individual streets (so-called "linear" streets).  However, many nearby villages have nevertheless been able to reduce their speed limits to 25 mph throughout.
 
-## Disclaimer
+## Disclaimers
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any material published herein represents work-in-progress and may not be up-to-date or accurate.`
 
-Any opinions expressed here represent the individual opinions of specific committee members, not the committee as a whole nor the Village of Croton-on-Hudson.
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any opinions expressed here represent the individual opinions of specific committee members, not the committee as a whole nor the Village of Croton-on-Hudson.`
 
 ## New York State speed limit restrictions
 
