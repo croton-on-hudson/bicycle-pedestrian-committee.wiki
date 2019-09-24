@@ -19,6 +19,7 @@ Passive traffic calming techniques such as those below may result in increased r
 * [Temporary barriers](#temporary-barriers)
 * [Crosswalks](#crosswalks)
 * [Speed tables](#speed-tables)
+* [Speed cushions](#speed-cushions)
 * [Midblock crossings](#midblock-crossings)
 * [Crossing islands](#crossing-islands)
 * [Curb extensions](#curb-extensions)
@@ -126,7 +127,7 @@ Additional guidance for crosswalks:
 
 A speed table is a term used to describe a very long and broad speed hump, or a flat-topped speed hump. Sometimes a pedestrian crossing is provided in the flat portion of the speed table. Speed tables can be used in combination with [curb extensions](#curb-extensions) where parking exists.
 
-## Speed cushion
+## Speed cushions
 ![speed cushion](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/speed_cushion.png?raw=true)
 
 A speed cushion consists of two or more raised areas placed laterally across a roadway The height and length of the raised areas are comparable to the dimensions of a speed hump. The primary difference is that a speed cushion has gaps (often referred to as "cutouts") between the raised areas to enable a vehicle with a wide track (e.g., a large emergency vehicle, some trucks, some buses) to pass though the feature without any vertical deflection.
