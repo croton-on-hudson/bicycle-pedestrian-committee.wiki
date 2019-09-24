@@ -21,7 +21,7 @@ Passive traffic calming techniques such as those below may result in increased r
 * [Speed tables](#speed-tables)
 * [Midblock crossings](#midblock-crossings)
 * [Crossing islands](#crossing-islands)
-* [Curb extensions](##curb-extensions-aka-bulb-outs-or-neck-downs)
+* [Curb extensions](#curb-extensions)
 * [Curb ramps](#curb-ramps)
 * [Road diets](#road-diets)
 
@@ -75,7 +75,7 @@ Smaller neighborhood roundabouts, called mini-circles, can be used in place of 4
 ## Chokers
 ![chokers](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/chokers.png?raw=true)
 
-Chokers are [curb extensions](##curb-extensions-aka-bulb-outs-or-neck-downs) that narrow a street by widening its [sidewalks](#sidewalks), planting strips, or placing other obstacles for cars, effectively creating a pinch point along the street. Chokers can have a dramatic effect by reducing a two-lane street to one lane at the choker point (or two narrow lanes), requiring motorists to yield to each other or slow down. This kind of design is usually only appropriate for low-volume, low-speed streets. Be careful to accommodate bikes through the area as the chokers may push bikes onto the sidewalk or into traffic.
+Chokers are [curb extensions](#curb-extensions) that narrow a street by widening its [sidewalks](#sidewalks), planting strips, or placing other obstacles for cars, effectively creating a pinch point along the street. Chokers can have a dramatic effect by reducing a two-lane street to one lane at the choker point (or two narrow lanes), requiring motorists to yield to each other or slow down. This kind of design is usually only appropriate for low-volume, low-speed streets. Be careful to accommodate bikes through the area as the chokers may push bikes onto the sidewalk or into traffic.
 
 ## Temporary barriers
 ![folding bollards](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/folding_bollards.png?raw=true)
@@ -124,7 +124,14 @@ Additional guidance for crosswalks:
 ## Speed tables
 ![speed table](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/speed_table.png?raw=true)
 
-A speed table is a term used to describe a very long and broad speed hump, or a flat-topped speed hump. Sometimes a pedestrian crossing is provided in the flat portion of the speed table. Speed tables can be used in combination with [curb extensions](##curb-extensions-aka-bulb-outs-or-neck-downs) where parking exists.
+A speed table is a term used to describe a very long and broad speed hump, or a flat-topped speed hump. Sometimes a pedestrian crossing is provided in the flat portion of the speed table. Speed tables can be used in combination with [curb extensions](#curb-extensions) where parking exists.
+
+## Speed cushion
+![speed cushion](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/speed_cushion.png?raw=true)
+
+A speed cushion consists of two or more raised areas placed laterally across a roadway The height and length of the raised areas are comparable to the dimensions of a speed hump. The primary difference is that a speed cushion has gaps (often referred to as "cutouts") between the raised areas to enable a vehicle with a wide track (e.g., a large emergency vehicle, some trucks, some buses) to pass though the feature without any vertical deflection.
+
+Another difference between a speed cushion and a speed hump is the common practice for the top of the speed cushion to be level. Like a speed hump, the profile of a speed cushion is gentle enough to provide a comfortable ride when traversed at a speed of approximately 20 to 25 MPH.
 
 ## Midblock crossings
 Pedestrians are sensitive to out-of-the-way travel, and reasonable accommodation should be made to make crossings both convenient and safe at locations with adequate visibility. With this in mind, it may be necessary to provide a crossing for pedestrians at midblock as opposed to an intersection. 
@@ -136,9 +143,9 @@ At specific locations where intersections are spaced relatively far apart or sub
 
 Crossing islands, also known as center islands, refuge islands, pedestrian islands, or median slow points, are islands placed in the center of the street at intersections or [mid-block](#midblock-crossings) to help protect crossing pedestrians from motor vehicles. Center crossing islands allow pedestrians to deal with only one direction of traffic at a time. Pedestrians can stop partway across the street and wait for an adequate gap in traffic before crossing the second half of the street. Where mid-block or intersection [crosswalks](#crosswalks) are installed at uncontrolled locations (i.e., where no traffic signals or stop signs exist), crossing islands should be considered as a supplement to the crosswalk, especially in multi-lane roadways. Crosswalk signs at the crossing and signs in advance of the crossing should be installed.
 
-If there is enough width, center crossing islands and [curb extensions](##curb-extensions-aka-bulb-outs-or-neck-downs) can be used together to create a highly improved pedestrian crossing. Detectable warnings are needed at cut-throughs to identify the pedestrian refuge area to the visually impaired. This kind of facility has been demonstrated to significantly decrease the percentage of pedestrian crashes.
+If there is enough width, center crossing islands and [curb extensions](#curb-extensions) can be used together to create a highly improved pedestrian crossing. Detectable warnings are needed at cut-throughs to identify the pedestrian refuge area to the visually impaired. This kind of facility has been demonstrated to significantly decrease the percentage of pedestrian crashes.
 
-## Curb extensions (a.k.a. bulb-outs or neck-downs)
+## Curb extensions
 ![curb extension](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/curb_extension.png?raw=true)
 
 Curb extensions, also known as bulb-outs or neck-downs, extend the [sidewalk](#sidewalks) or curb line out into the parking lane, reducing the effective street width. They significantly improve pedestrian crossings by reducing the crossing distance, visually and physically narrowing the roadway, bringing pedestrians out from behind parked cars, improving the ability of pedestrians and motorists to see each other, and reducing the time that pedestrians are in the street.
@@ -163,7 +170,8 @@ The [Federal Highway Administration](https://safety.fhwa.dot.gov/road_diets/reso
 - Cornell Local Roads Program's document titled, [Complete Streets: Planning Safer Communities for Bicyclists and Pedestrians](https://cornell.box.com/clrp-ws-cs) outlines a variety of traffic calming techniques (starting on page 30).
 - Safe Routes to School Online Guide - [Tools to Reduce Crossing Distances for Pedestrians](http://guide.saferoutesinfo.org/engineering/tools_to_reduce_crossing_distances_for_pedestrians.cfm)
 -[New Haven Complete Streets document, see pages 48-56](https://www.smartgrowthamerica.org/app/legacy/documents/cs/policy/cs-ct-newhaven-manual.pdf)
-- US Department of Transportation - [A Review of Pedestrian Safety Research in the United States and Abroad](https://www.fhwa.dot.gov/publications/research/safety/pedbike/03042/part3.cfm)
+- US Department of Transportation - Federal Highway Administration [Review of Pedestrian Safety Research in the United States and Abroad](https://www.fhwa.dot.gov/publications/research/safety/pedbike/03042/part3.cfm)
+- US Department of Transportation - Federal Highway Administration [Traffic Calming ePrimer](https://safety.fhwa.dot.gov/speedmgt/ePrimer_modules/module3pt2.cfm) contains guides to the appropriate application of many traffic calming techniques.
 
 ## Committee issues
 View [issues the committee is involved with related to traffic calming](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/projects/1?card_filter_query=label%3A%22traffic+calming%22) in the village
