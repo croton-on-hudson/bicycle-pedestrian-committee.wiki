@@ -27,7 +27,7 @@ Passive traffic calming techniques such as those below may result in increased r
 * [Road diets](#road-diets)
 
 ## Road shoulders
-![paved shoulder with buffered rumble strips](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/traffic_calming_designs/paved_shoulder_buffered_rumble_strips.png?raw=true)
+![paved shoulder with buffered rumble strips](images/traffic_calming_designs/paved_shoulder_buffered_rumble_strips.png?raw=true)
 
 Paved shoulders provide benefits to bicyclists, pedestrians and motorists. They are an excellent way to provide the space needed to enable all users to “share the road” safely. They also extend pavement life, and allow for snow storage, vehicular breakdowns and school bus stops. The New York State Bike Route System includes many miles of paved shoulders along existing Routes 5, 9, 11 and 17, which have been designated as cross-state bike routes.On very low volume streets with good sight lines, traffic may be so light that pedestrians can walk in the street and [sidewalks](#sidewalks) are unnecessary. 
 
