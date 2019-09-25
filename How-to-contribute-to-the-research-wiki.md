@@ -6,7 +6,7 @@ The following instructions assume you have been given permission to contribute t
 To view the research wiki, 
 - Click the "Wiki" tab towards the top of the screen
 
-![How to access the research wiki](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/how_to_use_wiki/1.view_wiki.png?raw=true)
+![How to access the research wiki](images/how_to_use_wiki/1.view_wiki.png?raw=true)
 
 ## Editing an existing page
 To edit an existing page on the wiki:
@@ -15,7 +15,7 @@ To edit an existing page on the wiki:
 - Include a very short note about what you changed in the field just above the "Save" button
 - Click the "Save" button to commit the changes
 
-![Click to edit an existing page](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/how_to_use_wiki/2.click_to_edit_page.png?raw=true)
+![Click to edit an existing page](images/how_to_use_wiki/2.click_to_edit_page.png?raw=true)
 
 ## Creating a new page
 To create a new page on the wiki:
@@ -24,7 +24,7 @@ To create a new page on the wiki:
 - Include a very short note about what the page is for in the field just above the "Save" button
 - Click the "Save" button to commit the changes
 
-![Click to create a new page](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/docs/images/wiki/how_to_use_wiki/3.click_to_create_new_page.png?raw=true)
+![Click to create a new page](images/how_to_use_wiki/3.click_to_create_new_page.png?raw=true)
 
 ## Understanding Markdown syntax
 Pages in this wiki are formatted using a very popular syntax known as Markdown.  This lets writers focus on their writing, and not obsess over formatting and how the page looks.
