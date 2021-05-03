@@ -1,9 +1,8 @@
 This document contains a compilation of notes about bicycle helmets and safety to help inform committee discussion.
 
 ## Disclaimers
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any material published herein represents work-in-progress and may not be up-to-date or accurate.`
-
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Any opinions expressed here represent the individual opinions of specific committee members, not the committee as a whole nor the Village of Croton-on-Hudson.`
+- Any material published herein represents work-in-progress and may not be up-to-date or accurate.
+- Any opinions expressed here represent the individual opinions of specific committee members, not the committee as a whole nor the Village of Croton-on-Hudson.
 
 ## Useful references
 - [Village law](https://www.ecode360.com/CR0035) seems to make no mention of helmet requirements
