@@ -142,6 +142,8 @@ Additional guidance for crosswalks:
 
 A speed table is a term used to describe a very long and broad speed hump, or a flat-topped speed hump. Sometimes a pedestrian crossing is provided in the flat portion of the speed table. Speed tables can be used in combination with [curb extensions](#curb-extensions) where parking exists.
 
+Local agencies are often concerned that speed tables will interfere with snow plowing and emergency response vehicle access. However, the Federal Highway Administration has [recommendations to accomodate these concerns](https://safety.fhwa.dot.gov/speedmgt/ePrimer_modules/module5.cfm), including proper training of crews, specific designs to minimize the impact on emergency vehicles, signage to snow plow crews indicating presence of traffic calming devices, gently sloped speed tables and rubber-tipped snow plows to avoid damage, among others.
+
 ## Speed cushions
 
 ![speed cushion](https://github.com/croton-on-hudson/bicycle-pedestrian-committee/blob/master/wiki_images/traffic_calming_designs/speed_cushion.png?raw=true)
